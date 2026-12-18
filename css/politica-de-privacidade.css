@@ -1,0 +1,209 @@
+
+/* ==========================================
+   POLÍTICA DE PRIVACIDADE - CLASS
+========================================== */
+
+body {
+    overflow-x: hidden;
+}
+
+/* BANNER */
+
+.privacidade-hero {
+    width: 100%;
+    min-height: 260px;
+    padding: 55px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #233b2d;
+    text-align: center;
+}
+
+.privacidade-hero-conteudo {
+    max-width: 800px;
+}
+
+.privacidade-hero span {
+    display: block;
+    margin-bottom: 12px;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #dfbf80;
+}
+
+.privacidade-hero h1 {
+    margin: 0 0 15px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #f3d8a3;
+}
+
+.privacidade-hero p {
+    margin: 0;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+/* CONTEÚDO */
+
+.privacidade-secao {
+    padding: 45px 20px 65px;
+    background: #faf8f5;
+}
+
+.privacidade-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 45px 55px;
+
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, .10);
+
+    box-sizing: border-box;
+}
+
+.privacidade-container h2 {
+    margin: 35px 0 15px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(22px, 2.5vw, 28px);
+    font-weight: 400;
+    line-height: 1.35;
+    color: #233b2d;
+}
+
+.privacidade-container p,
+.privacidade-container li {
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #344b3e;
+}
+
+.privacidade-container p {
+    margin: 0 0 18px;
+}
+
+.privacidade-container ul {
+    margin: 15px 0 25px;
+    padding-left: 25px;
+}
+
+.privacidade-container li {
+    margin-bottom: 13px;
+    padding-left: 5px;
+}
+
+.privacidade-container li::marker {
+    color: #c9a867;
+}
+
+.privacidade-container strong {
+    font-weight: 600;
+    color: #233b2d;
+}
+
+.privacidade-container a {
+    color: #233b2d;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.privacidade-container a:hover {
+    color: #9a783c;
+}
+
+.privacidade-contatos {
+    list-style: none;
+    padding-left: 0 !important;
+}
+
+.privacidade-contatos li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eae5dd;
+}
+
+.privacidade-atualizacao {
+    margin-top: 35px !important;
+    padding-top: 18px;
+
+    border-top: 1px solid #e8e1d7;
+
+    font-size: 12px !important;
+    font-style: italic;
+    color: #68766b !important;
+}
+
+/* RODAPÉ */
+
+.privacidade-direitos {
+    margin: 28px 0 0;
+    text-align: center;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 11px;
+    color: #f3d8a3;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .privacidade-hero {
+        min-height: 220px;
+        padding: 45px 20px;
+    }
+
+    .privacidade-secao {
+        padding: 25px 15px 45px;
+    }
+
+    .privacidade-container {
+        padding: 32px 25px;
+    }
+
+    .privacidade-container p,
+    .privacidade-container li {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .privacidade-hero h1 {
+        font-size: 31px;
+    }
+
+    .privacidade-hero p {
+        font-size: 12px;
+    }
+
+    .privacidade-secao {
+        padding: 15px 10px 35px;
+    }
+
+    .privacidade-container {
+        padding: 25px 18px;
+    }
+
+    .privacidade-container h2 {
+        font-size: 23px;
+    }
+
+    .privacidade-container ul {
+        padding-left: 20px;
+    }
+}

@@ -1,0 +1,2418 @@
+
+/* ==========================================
+   CLASS BARBACENA - LINHA PLUS SIZE
+   PRIMEIRA SEÇÃO - MOMENTO CLASS
+========================================== */
+
+/* BANNER PRINCIPAL */
+
+.plus-hero {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url('../assents/images/banner-vestidos-plus-zise-scaled.webp');
+
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+    background-color: #a9a3a1;
+}
+
+/* CONTAINER DO BANNER */
+
+.plus-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    min-height: 650px;
+
+    margin: 0 auto;
+    padding: 35px 55px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* ==========================================
+   CAIXA VERDE TRANSLÚCIDA - MOMENTO CLASS
+========================================== */
+
+.plus-hero-card {
+    width: 40%;
+    max-width: 530px;
+    padding: 38px 32px;
+    box-sizing: border-box;
+
+    background: rgba(53, 77, 62, 0.88);
+    border-radius: 8px;
+
+    text-align: center;
+    color: #ffffff;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.20);
+}
+
+
+/* TÍTULO */
+
+.plus-hero-card h1 {
+    margin: 0 0 25px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(29px, 3vw, 43px);
+    font-weight: 400;
+    line-height: 1.25;
+
+    color: #f3d8a3;
+}
+
+/* PARÁGRAFOS */
+
+.plus-hero-card p {
+    margin: 0 0 16px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.65;
+
+    color: #ffffff;
+}
+
+.plus-hero-card p strong {
+    font-weight: 600;
+    color: #f3d8a3;
+}
+
+/* BOTÃO DOURADO */
+
+.plus-hero-botao {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 13px 26px;
+
+    background: #d9bd7d;
+    color: #22382b;
+
+    border-radius: 30px;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.plus-hero-botao:hover {
+    background: #f0d59b;
+    color: #22382b;
+
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .plus-hero,
+    .plus-hero-container {
+        min-height: 500px;
+    }
+
+    .plus-hero-container {
+        padding: 30px;
+    }
+
+    .plus-hero-card {
+        width: 50%;
+        padding: 30px 25px;
+    }
+
+    .plus-hero-card h1 {
+        font-size: 32px;
+    }
+
+    .plus-hero-card p {
+        font-size: 14px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+ 
+.plus-hero {
+    min-height: 800px;
+    background-position: 65% center;
+}
+
+.plus-hero-container {
+    min-height: 710px;
+    padding: 25px 18px;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+
+    .plus-hero-card {
+        width: 100%;
+        max-width: 430px;
+        padding: 26px 20px;
+        border-radius: 7px;
+    }
+
+    .plus-hero-card h1 {
+        font-size: 28px;
+        margin-bottom: 16px;
+    }
+
+    .plus-hero-card p {
+        font-size: 13px;
+        line-height: 1.55;
+        margin-bottom: 12px;
+    }
+
+    .plus-hero-botao {
+        margin-top: 8px;
+        padding: 11px 20px;
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   ACESSIBILIDADE
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .plus-hero-botao {
+        transition: none;
+    }
+
+    .plus-hero-botao:hover {
+        transform: none;
+    }
+}
+
+
+/* ==========================================
+   COLEÇÃO DEBUTANTE PLUS SIZE
+========================================== */
+
+.plus-colecao {
+    width: 100%;
+    padding: 65px 25px;
+    background: #faf8f5;
+    box-sizing: border-box;
+}
+
+.plus-colecao-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.plus-colecao-cabecalho {
+    max-width: 950px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.plus-colecao-cabecalho h2 {
+    margin: 0 0 15px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+
+.plus-colecao-cabecalho p {
+    margin: 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #444;
+}
+
+
+/* ==========================================
+   CARROSSEL PRINCIPAL
+========================================== */
+
+.plus-carrossel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.plus-carrossel-janela {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.plus-carrossel-trilho {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.plus-carrossel-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* ==========================================
+   CARTÕES DOS VESTIDOS - LINHA PLUS SIZE
+========================================== */
+
+.plus-vestido {
+    position: relative;
+    display: block;
+
+    /* Três vestidos completos e parte do quarto */
+    flex: 0 0 28%;
+    min-width: 0;
+
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+
+    background: #eae5df;
+    cursor: pointer;
+    text-align: center;
+    scroll-snap-align: start;
+
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.12);
+}
+
+/* FOTOGRAFIAS */
+
+.plus-vestido img {
+    display: block;
+    width: 100%;
+    height: 460px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    will-change: transform;
+
+    transition: transform 0.8s ease-in-out;
+}
+
+/* EFEITO SUAVE AO PASSAR O MOUSE */
+
+@media (hover: hover) and (pointer: fine) {
+    .plus-vestido:hover img {
+        transform: translate3d(0, 0, 0) scale(1.025);
+    }
+}
+
+.plus-vestido-etiqueta {
+    position: absolute;
+    left: 50%;
+    bottom: 13px;
+    transform: translateX(-50%);
+
+    max-width: calc(100% - 20px);
+    padding: 9px 14px;
+    border-radius: 25px;
+
+    background: #ffffff;
+    color: #233b2d;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+.plus-vestido-etiqueta,
+.plus-vestido:hover .plus-vestido-etiqueta {
+    background: #ffffff;
+    color: #233b2d;
+}
+
+/* SETAS DO CARROSSEL */
+
+.plus-carrossel-seta {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 45px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #233b2d;
+    font-size: 24px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.plus-carrossel-seta:hover {
+    color: #c5a56c;
+}
+
+.plus-carrossel-seta:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+/* ==========================================
+   MODAL - GALERIA AMPLIADA
+========================================== */
+
+.plus-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background: rgba(13, 24, 18, 0.94);
+    overflow-y: auto;
+}
+
+.plus-modal.ativo {
+    display: flex;
+}
+
+.plus-modal-conteudo {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    max-height: calc(100vh - 40px);
+    padding: 35px 55px 25px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    background: #f9f7f2;
+    text-align: center;
+    overflow-y: auto;
+}
+
+.plus-modal-fechar {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    z-index: 2;
+    padding: 0 6px;
+    border: none;
+    background: transparent;
+    color: #233b2d;
+    font-size: 36px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#plus-modal-titulo {
+    margin: 0 0 20px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #233b2d;
+}
+
+.plus-modal-visualizador {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.plus-modal-midia {
+    flex: 1;
+    min-width: 0;
+    height: min(65vh, 590px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #eae6df;
+    border-radius: 5px;
+}
+
+.plus-modal-midia img,
+.plus-modal-midia video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.plus-modal-seta {
+    flex: 0 0 35px;
+    width: 35px;
+    height: 50px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #233b2d;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.plus-modal-seta:hover {
+    color: #c5a56c;
+}
+
+.plus-modal-indicador {
+    margin-top: 12px;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    color: #555;
+}
+
+/* BOTÃO WHATSAPP DO MODAL */
+
+.plus-modal-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 18px;
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: #233b2d;
+    color: #fff;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.plus-modal-whatsapp:hover {
+    background: #365841;
+    color: #fff;
+}
+
+.plus-modal-whatsapp i {
+    font-size: 18px;
+}
+
+/* IMPEDE ROLAGEM DA PÁGINA COM MODAL ABERTO */
+
+body.plus-modal-aberto {
+    overflow: hidden;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .plus-vestido {
+        flex-basis: calc((100% - 30px) / 3);
+    }
+
+    .plus-vestido img {
+        height: 360px;
+    }
+
+    .plus-modal-conteudo {
+        padding: 35px 30px 25px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+    .plus-colecao {
+        padding: 45px 12px;
+    }
+
+    .plus-colecao-cabecalho {
+        margin-bottom: 25px;
+    }
+
+    .plus-colecao-cabecalho h2 {
+        font-size: 27px;
+    }
+
+    .plus-colecao-cabecalho p {
+        font-size: 13px;
+    }
+
+    .plus-carrossel {
+        gap: 4px;
+    }
+
+    .plus-carrossel-seta {
+        flex: 0 0 24px;
+        width: 24px;
+        font-size: 20px;
+    }
+
+    .plus-vestido {
+        flex-basis: 80%;
+    }
+
+    .plus-vestido img {
+        height: 400px;
+    }
+
+    .plus-modal {
+        padding: 10px;
+    }
+
+    .plus-modal-conteudo {
+        max-height: calc(100vh - 20px);
+        padding: 42px 10px 20px;
+    }
+
+    #plus-modal-titulo {
+        font-size: 24px;
+    }
+
+    .plus-modal-visualizador {
+        gap: 3px;
+    }
+
+    .plus-modal-seta {
+        flex: 0 0 23px;
+        width: 23px;
+        font-size: 20px;
+    }
+
+    .plus-modal-midia {
+        height: min(60vh, 480px);
+    }
+
+    .plus-modal-whatsapp {
+        max-width: 100%;
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .plus-carrossel-trilho {
+        scroll-behavior: auto;
+    }
+
+    .plus-vestido img {
+        transition: none;
+    }
+}
+/* ==========================================
+   MODAL PLUS SIZE - ESTILO ORIGINAL
+========================================== */
+
+/* Fundo preto transparente */
+.plus-modal {
+    background: rgba(0, 0, 0, 0.94);
+    padding: 0;
+}
+
+/* Remove a caixa branca */
+.plus-modal-conteudo {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 100vh;
+    max-height: 100vh;
+    padding: 20px 40px;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+/* Oculta o título superior */
+#plus-modal-titulo {
+    display: none;
+}
+
+/* Foto centralizada */
+.plus-modal-visualizador {
+    width: 100%;
+    height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Remove o fundo bege da fotografia */
+.plus-modal-midia {
+    flex: 1;
+    height: 100%;
+    max-height: calc(100vh - 90px);
+    background: transparent;
+    border-radius: 0;
+}
+
+/* Foto inteira, sem cortes */
+.plus-modal-midia img,
+.plus-modal-midia video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Botão de fechar no canto superior direito */
+.plus-modal-fechar {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    color: #ffffff;
+    font-size: 30px;
+    z-index: 10001;
+}
+
+/* Setas brancas nas laterais */
+.plus-modal-seta {
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.plus-modal-seta:hover {
+    color: #ffffff;
+}
+
+/* Indicador discreto */
+.plus-modal-indicador {
+    position: fixed;
+    bottom: 62px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #ffffff;
+    font-size: 12px;
+}
+
+/* WhatsApp centralizado embaixo */
+.plus-modal-whatsapp {
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    background: #25d366;
+    color: #ffffff;
+    z-index: 10001;
+}
+
+.plus-modal-whatsapp:hover {
+    background: #20bd5a;
+    color: #ffffff;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+
+    .plus-modal-conteudo {
+        padding: 20px 8px;
+    }
+
+    .plus-modal-visualizador {
+        height: calc(100vh - 110px);
+    }
+
+    .plus-modal-midia {
+        max-height: calc(100vh - 110px);
+    }
+
+    .plus-modal-seta {
+        flex: 0 0 20px;
+        width: 20px;
+    }
+
+    .plus-modal-whatsapp {
+        width: max-content;
+        max-width: 90%;
+        font-size: 11px;
+    }
+}
+
+
+
+  
+
+
+/* ==========================================
+   HISTÓRIAS - MOMENTO CLASS
+   AJUSTADO COM BASE NO SITE ORIGINAL
+========================================== */
+
+.plus-historias {
+    width: 100%;
+    background: #faf8f5;
+    padding: 30px 20px 50px;
+    box-sizing: border-box;
+}
+
+.plus-historias-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 25px 35px 40px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.10);
+}
+
+/* TÍTULO E DESCRIÇÃO */
+
+.plus-historias-cabecalho {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.plus-historias-cabecalho h2 {
+    margin: 0 0 16px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+.plus-historias-cabecalho p {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    color: #444;
+}
+
+/* CARROSSEL */
+
+.plus-depoimentos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.plus-depoimentos-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.plus-depoimentos-trilho {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+    padding: 20px 5px 40px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.plus-depoimentos-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+/* SETAS */
+
+.plus-depoimentos-seta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #e9e6e0;
+    border-radius: 50%;
+    background: #fff;
+    color: #233b2d;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.plus-depoimentos-seta:hover {
+    background: #f3eee5;
+}
+
+/* ==========================================
+   CARTÕES - PROPORÇÕES DO ORIGINAL
+========================================== */
+
+.plus-depoimento-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 calc((100% - 30px) / 2);
+    min-width: 0;
+
+    /* Sem altura fixa */
+    height: auto;
+    min-height: 0;
+
+    /* Mesmo espaçamento interno do original */
+    padding: 40px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    scroll-snap-align: start;
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* EFEITO DOURADO - SOMENTE NO HOVER */
+
+.plus-depoimento-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #b38a58,
+        transparent
+    );
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .plus-depoimento-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 50px rgba(179,138,88,0.15);
+    }
+
+    .plus-depoimento-card:hover::before {
+        opacity: 1;
+    }
+}
+
+/* ESTRELAS */
+
+.plus-depoimento-estrelas {
+    color: #b38a58;
+    font-size: 19px;
+    letter-spacing: 3px;
+    line-height: 1.4;
+}
+
+/* ASPAS DECORATIVAS */
+
+.plus-depoimento-aspas {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1;
+    color: rgba(179,138,88,0.18);
+}
+
+/* TÍTULO DO DEPOIMENTO */
+
+.plus-depoimento-card h3 {
+    margin: 24px 0 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -0.3px;
+    color: #111111;
+}
+
+/* TEXTO DO DEPOIMENTO */
+
+.plus-depoimento-card > p {
+    flex: 1;
+    margin: 19px 0 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #444444;
+}
+
+/* ==========================================
+   RODAPÉ DOS CARTÕES
+========================================== */
+
+.plus-depoimento-rodape {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+}
+
+/* FOTO DA CLIENTE */
+
+.plus-depoimento-rodape img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* NOME E IDENTIFICAÇÃO */
+
+.plus-depoimento-cliente {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.plus-depoimento-cliente strong {
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #222;
+}
+
+.plus-depoimento-cliente span {
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* LER MAIS */
+
+.plus-depoimento-rodape a {
+    margin-left: auto;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #b38a58;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.plus-depoimento-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   CHAMADA FINAL
+========================================== */
+
+.plus-historias-final {
+    margin-top: 55px;
+    text-align: center;
+}
+
+.plus-historias-final h3 {
+    margin: 0 0 12px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+
+/* TEXTO ABAIXO DOS DEPOIMENTOS */
+
+.plus-historias-final p {
+    max-width: 1050px;
+    margin: 0 auto 25px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 1.6;
+
+    color: #444;
+    text-align: center;
+}
+
+/* BOTÃO QUERO VIVER ESSA EXPERIÊNCIA */
+
+.plus-historias-botao {
+    display: inline-block;
+    padding: 16px 32px;
+
+    border-radius: 30px;
+    background: #233b2d;
+    color: #ffffff;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background 0.3s ease;
+}
+
+
+.plus-historias-botao:hover {
+    background: #365841;
+    color: #fff;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+    .plus-historias-container {
+        padding: 25px 22px 35px;
+    }
+
+    .plus-depoimento-card {
+        padding: 28px;
+    }
+
+    .plus-depoimento-card h3 {
+        font-size: 22px;
+    }
+
+    .plus-depoimento-card > p {
+        font-size: 16px;
+    }
+
+    .plus-depoimento-rodape {
+        margin-top: 28px;
+    }
+}
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 768px) {
+    .plus-historias {
+        padding: 25px 12px 40px;
+    }
+
+    .plus-historias-container {
+        padding: 25px 15px 35px;
+    }
+
+    .plus-historias-cabecalho {
+        margin-bottom: 25px;
+    }
+
+    .plus-historias-cabecalho h2 {
+        font-size: 27px;
+    }
+
+    .plus-historias-cabecalho p {
+        font-size: 15px;
+    }
+
+    .plus-depoimentos {
+        gap: 6px;
+    }
+
+    .plus-depoimentos-trilho {
+        gap: 15px;
+        padding: 15px 5px 30px;
+    }
+
+    .plus-depoimentos-seta {
+        flex: 0 0 30px;
+        width: 30px;
+        height: 30px;
+        font-size: 16px;
+    }
+
+    .plus-depoimento-card {
+        flex-basis: 100%;
+        padding: 25px 20px;
+    }
+
+    .plus-depoimento-card h3 {
+        font-size: 20px;
+        margin-top: 16px;
+    }
+
+    .plus-depoimento-card > p {
+        font-size: 15px;
+    }
+
+    .plus-depoimento-rodape {
+        margin-top: 24px;
+        padding-top: 15px;
+        gap: 10px;
+    }
+
+    .plus-depoimento-rodape img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .plus-depoimento-cliente strong {
+        font-size: 15px;
+    }
+
+    .plus-depoimento-cliente span {
+        font-size: 11px;
+    }
+
+    .plus-depoimento-rodape a {
+        font-size: 12px;
+    }
+
+    .plus-historias-final {
+        margin-top: 35px;
+    }
+
+    .plus-historias-final h3 {
+        font-size: 25px;
+    }
+
+    .plus-historias-final p {
+        font-size: 15px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    .plus-depoimentos-trilho {
+        scroll-behavior: auto;
+    }
+
+    .plus-depoimento-card {
+        transition: none;
+    }
+}
+
+/* DIFERENCIAIS E CONTATO */
+
+.plus-diferenciais,
+.plus-contato {
+    background: #faf8f5;
+    padding: 35px 22px;
+}
+
+.plus-secao-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.10);
+}
+
+.plus-diferenciais h2,
+.plus-contato h2 {
+    max-width: 900px;
+    margin: 0 auto 16px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+    text-align: center;
+}
+
+.plus-secao-intro {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-size: 14px;
+    line-height: 1.75;
+    text-align: center;
+    color: #333;
+}
+
+
+/* ==========================================
+   DIFERENCIAIS DA CLASS
+   CORREÇÃO DE LARGURA E PROPORÇÕES
+========================================== */
+
+.plus-diferenciais {
+    width: 100%;
+    padding: 20px 25px 45px;
+    background: #faf8f5;
+    box-sizing: border-box;
+}
+
+/* FAZ O BLOCO OCUPAR A LARGURA DA TELA */
+
+.plus-diferenciais .plus-secao-container {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: calc(100vw - 50px);
+    max-width: none;
+
+    margin: 0;
+    padding: 35px 25px 20px;
+    box-sizing: border-box;
+
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.10);
+}
+
+/* TÍTULO PRINCIPAL */
+
+.plus-diferenciais h2 {
+    max-width: 1350px;
+    margin: 0 auto 20px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 39px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    text-align: center;
+    color: #233b2d;
+}
+
+
+/* ==========================================
+   TEXTO - UMA LOJA PREPARADA
+========================================== */
+
+.plus-diferenciais .plus-secao-intro {
+    display: block;
+    width: 100%;
+    max-width: 1350px;
+
+    margin: 0 auto 40px;
+    padding: 0;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.6;
+    letter-spacing: 0;
+
+    color: #333333;
+    text-align: center;
+}
+
+/* ==========================================
+   TEXTO - UMA LOJA PREPARADA
+========================================== */
+
+.plus-diferenciais .plus-secao-intro {
+    display: block;
+    width: 100%;
+    max-width: 1350px;
+
+    margin: 0 auto 40px;
+    padding: 0;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.6;
+    letter-spacing: 0;
+
+    color: #333333;
+    text-align: center;
+}
+
+/* CARROSSEL DOS CARTÕES */
+
+
+/* ==========================================
+   CARROSSEL DOS DIFERENCIAIS
+========================================== */
+
+.plus-diferenciais-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    gap: 20px;
+    width: 100%;
+
+    padding: 42px 0 12px;
+    box-sizing: border-box;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.plus-diferenciais-grid::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+
+.plus-diferencial-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 0 0 calc((100% - 60px) / 4);
+    width: calc((100% - 60px) / 4);
+    min-width: 0;
+    max-width: none;
+
+    /* ALTURA DOS CARTÕES */
+    aspect-ratio: auto;
+    height: 400px;
+    min-height: 300px;
+
+    margin: 0;
+    padding: 45px 18px 22px;
+    box-sizing: border-box;
+
+    background: #233b2d;
+    color: #f5e5b6;
+
+    border-radius: 10px;
+    text-align: center;
+    scroll-snap-align: start;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.13);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* ÍCONES DOURADOS */
+
+.plus-diferencial-card img {
+    display: block;
+
+    width: 140px;
+    max-width: 90%;
+    height: 75px;
+    flex-shrink: 0;
+
+    margin: -88px auto 22px;
+
+    object-fit: contain;
+    border-radius: 10px;
+    background: #d9ba80;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.14);
+}
+
+/* TÍTULOS DOS CARTÕES */
+
+.plus-diferencial-card h3 {
+    margin: 0 0 14px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #f5e5b6;
+    text-align: center;
+}
+
+/* DESCRIÇÕES DOS CARTÕES */
+
+
+.plus-diferencial-card p {
+    margin: 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 25px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #fff6dc;
+    text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .plus-diferenciais h2 {
+        font-size: 32px;
+    }
+
+    .plus-diferenciais .plus-secao-intro {
+        font-size: 16px;
+    }
+
+    
+.plus-diferencial-card {
+    flex: 0 0 45%;
+    width: 45%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 1.55 / 1;
+}
+
+
+    .plus-diferencial-card h3 {
+        font-size: 24px;
+    }
+
+    .plus-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+    .plus-diferenciais {
+        padding: 20px 12px 35px;
+    }
+
+    .plus-diferenciais .plus-secao-container {
+        width: calc(100vw - 24px);
+        padding: 25px 12px 20px;
+    }
+
+    .plus-diferenciais h2 {
+        font-size: 27px;
+    }
+
+    .plus-diferenciais .plus-secao-intro {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .plus-diferenciais-grid {
+        gap: 15px;
+        padding-top: 42px;
+    }
+
+    .plus-diferencial-card {
+        flex: 0 0 85%;
+        min-height: 340px;
+        padding: 60px 20px 25px;
+    }
+
+    .plus-diferencial-card img {
+        width: 125px;
+        height: 65px;
+        margin-top: -82px;
+    }
+
+    .plus-diferencial-card h3 {
+        font-size: 23px;
+    }
+
+    .plus-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plus-diferenciais-grid {
+        scroll-behavior: auto;
+    }
+
+    .plus-diferencial-card {
+        transition: none;
+    }
+}
+
+
+
+/* ==========================================
+   VESTIDO, FAQ, CONTATO E MAPA
+   MESMO PADRÃO DA PÁGINA DEBUTANTES
+========================================== */
+
+/* SEÇÃO SUPERIOR */
+
+body .plus-contato {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 25px 35px;
+    background: #fdfcf9;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* REMOVE A CAIXA BRANCA EXTERNA */
+
+body .plus-contato .plus-secao-container {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* TÍTULO PRINCIPAL */
+
+body .plus-contato h2 {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto 25px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #22382b;
+    text-align: center;
+}
+
+/* DESCRIÇÃO PRINCIPAL */
+
+
+body .plus-contato .plus-secao-intro {
+    display: block;
+    width: 100%;
+    max-width: 1050px;
+
+    margin: 0 auto 45px;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: #22382b;
+    text-align: center;
+}
+
+/* ==========================================
+   FAQ E INFORMAÇÕES EM DUAS COLUNAS
+========================================== */
+
+body .plus-contato-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 45px;
+    align-items: start;
+
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    text-align: left;
+}
+
+body .plus-faq,
+body .plus-informacoes {
+    min-width: 0;
+}
+
+/* TÍTULOS DAS COLUNAS */
+
+body .plus-faq h3,
+body .plus-informacoes h3 {
+    margin: 0 0 18px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #22382b;
+    text-align: center;
+}
+
+/* ==========================================
+   PERGUNTAS FREQUENTES
+========================================== */
+
+body .plus-faq details {
+    margin: 0;
+    border-bottom: 1px solid rgba(34, 56, 43, 0.15);
+}
+
+body .plus-faq summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 15px 30px 15px 0;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    color: #22382b;
+    cursor: pointer;
+    list-style: none;
+}
+
+body .plus-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+body .plus-faq summary::after {
+    content: '+';
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 19px;
+    font-weight: 400;
+    color: #22382b;
+}
+
+body .plus-faq details[open] summary::after {
+    content: '−';
+}
+
+body .plus-faq details p {
+    margin: 0;
+    padding: 0 0 15px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    color: #22382b;
+    text-align: left;
+}
+
+/* ==========================================
+   INFORMAÇÕES DA LOJA
+========================================== */
+
+body .plus-informacoes > p {
+    display: block;
+    margin: 0 0 5px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.45;
+
+    color: #22382b;
+    text-align: left;
+}
+
+body .plus-informacoes strong {
+    font-weight: 600;
+    color: #22382b;
+}
+
+body .plus-informacoes a:not(.plus-contato-botao) {
+    color: #22382b;
+    text-decoration: none;
+}
+
+body .plus-informacoes a:not(.plus-contato-botao):hover {
+    text-decoration: underline;
+}
+
+/* CONVITE PARA WHATSAPP */
+
+body .plus-informacoes h3:not(:first-child) {
+    margin: 18px 0 12px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #22382b;
+    text-align: center;
+}
+
+/* BOTÃO WHATSAPP */
+
+body .plus-contato-botao {
+    display: inline-block;
+    margin: 18px auto 0;
+    padding: 13px 25px;
+
+    border-radius: 50px;
+    background: #22382b;
+    color: #ffffff;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+
+    text-align: center;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+    transition: background 0.3s ease;
+}
+
+body .plus-contato-botao:hover {
+    background: #304c39;
+    color: #ffffff;
+    transform: none;
+}
+
+/* ==========================================
+   MAPA - LARGURA TOTAL
+========================================== */
+
+body .plus-mapa {
+    width: 100%;
+    max-width: none;
+    height: 500px;
+
+    margin: 35px 0 0;
+    padding: 0;
+
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+
+    background: #fdfcf9;
+}
+
+body .plus-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 500px;
+    border: 0;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+    body .plus-contato-grid {
+        column-gap: 25px;
+    }
+
+    body .plus-contato h2 {
+        font-size: 30px;
+    }
+
+    body .plus-faq h3,
+    body .plus-informacoes h3 {
+        font-size: 24px;
+    }
+}
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 768px) {
+    body .plus-contato {
+        padding: 30px 18px 35px;
+    }
+
+    body .plus-contato h2 {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    body .plus-contato .plus-secao-intro {
+        font-size: 15px;
+    }
+
+    body .plus-contato-grid {
+        grid-template-columns: 1fr;
+        row-gap: 35px;
+    }
+
+    body .plus-faq h3,
+    body .plus-informacoes h3 {
+        font-size: 24px;
+    }
+
+    body .plus-faq summary {
+        font-size: 15px;
+    }
+
+    body .plus-informacoes > p {
+        font-size: 14px;
+    }
+
+    body .plus-informacoes h3:not(:first-child) {
+        font-size: 24px;
+    }
+
+    body .plus-mapa,
+    body .plus-mapa iframe {
+        height: 380px;
+    }
+}
+
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .plus-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 50px;
+    }
+}
+
+@media (max-width: 650px) {
+    .plus-diferenciais,
+    .plus-contato {
+        padding: 25px 12px;
+    }
+
+    .plus-secao-container {
+        padding: 28px 15px;
+    }
+
+    .plus-diferenciais-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plus-diferencial-card {
+        max-width: 370px;
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .plus-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .plus-mapa {
+        height: 300px;
+    }
+}
+
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+    .plus-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 12px;
+    }
+}
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+    .plus-diferenciais .plus-secao-container {
+        padding: 25px 15px;
+    }
+
+    .plus-diferenciais h2 {
+        font-size: 24px;
+    }
+
+    .plus-diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .plus-diferencial-card {
+        max-width: 300px;
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        min-height: 205px;
+    }
+}
+
+/* INFORMAÇÕES - MESMO PADRÃO DA CLASS */
+
+.plus-informacoes .plus-dados-loja {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #22382b;
+    text-align: left;
+    margin: 0 0 18px;
+}
+
+.plus-informacoes .plus-convite-whatsapp {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #22382b;
+    text-align: center;
+    margin: 0 auto 15px;
+}
+
+.plus-informacoes .plus-contato-botao {
+    display: table;
+    margin: 18px auto 0;
+}
+.plus-informacoes .plus-dados-loja strong {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-weight: 700;
+    color: #22382b;
+}
+
+
+/* ==========================================
+   DEPOIMENTOS PLUS SIZE - MOBILE
+   CARTÕES MAIORES + SETAS NAS LATERAIS
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* ÁREA GERAL */
+    .plus-historias .plus-historias-container {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    /* CARROSSEL */
+    .plus-historias .plus-depoimentos {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0;
+        overflow: visible !important;
+    }
+
+    /* JANELA */
+    .plus-historias .plus-depoimentos-janela {
+        width: 100% !important;
+        min-width: 0;
+        overflow: hidden !important;
+    }
+
+    /* TRILHO */
+    .plus-historias .plus-depoimentos-trilho {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+
+        gap: 12px !important;
+        padding: 12px 4px 28px !important;
+        margin: 0 !important;
+
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .plus-depoimentos-trilho::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* CARTÃO MAIOR */
+    .plus-historias .plus-depoimento-card {
+        position: relative !important;
+        display: flex !important;
+        flex-direction: column !important;
+
+        flex: 0 0 96% !important;
+        width: 96% !important;
+        min-width: 96% !important;
+        max-width: none !important;
+
+        height: auto !important;
+        min-height: 310px !important;
+        box-sizing: border-box !important;
+
+        padding: 25px 20px 22px !important;
+
+        background: #ffffff !important;
+        border-radius: 12px !important;
+        box-shadow: 0 7px 20px rgba(0,0,0,0.08);
+
+        scroll-snap-align: start;
+    }
+
+    /* ESTRELAS */
+    .plus-historias .plus-depoimento-estrelas {
+        font-size: 16px !important;
+        letter-spacing: 3px !important;
+        line-height: 1.4 !important;
+        color: #b38a58 !important;
+    }
+
+    /* ASPAS */
+    .plus-historias .plus-depoimento-aspas {
+        position: absolute !important;
+        top: 15px !important;
+        right: 18px !important;
+        font-size: 43px !important;
+        color: rgba(179,138,88,0.2) !important;
+    }
+
+    /* TÍTULO */
+    .plus-historias .plus-depoimento-card h3 {
+        font-family: Georgia, serif !important;
+        font-size: 17px !important;
+        font-weight: 400 !important;
+        line-height: 1.4 !important;
+
+        margin: 16px 0 14px !important;
+        text-align: left !important;
+        color: #222 !important;
+    }
+
+    /* TEXTO */
+    .plus-historias .plus-depoimento-card > p {
+        flex: 0 0 auto !important;
+
+        font-family: 'Acherus Class Light', sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        line-height: 1.6 !important;
+
+        margin: 0 0 20px !important;
+        text-align: left !important;
+        color: #444 !important;
+    }
+
+    /* RODAPÉ */
+    .plus-historias .plus-depoimento-rodape {
+        display: flex !important;
+        align-items: center !important;
+        gap: 9px !important;
+
+        margin-top: auto !important;
+        padding-top: 14px !important;
+        border-top: 1px solid #f1eee9;
+    }
+
+    /* FOTO */
+    .plus-historias .plus-depoimento-rodape img {
+        width: 44px !important;
+        height: 44px !important;
+        flex-shrink: 0;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    /* NOME */
+    .plus-historias .plus-depoimento-cliente {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+        gap: 3px !important;
+    }
+
+    .plus-historias .plus-depoimento-cliente strong {
+        font-size: 12px !important;
+    }
+
+    .plus-historias .plus-depoimento-cliente span {
+        font-size: 9px !important;
+    }
+
+    /* LER MAIS */
+    .plus-historias .plus-depoimento-rodape a {
+        font-size: 10px !important;
+        white-space: nowrap;
+        margin-left: auto;
+    }
+
+    /* SETAS FORA DO TEXTO */
+    .plus-historias .plus-depoimentos-seta {
+        display: flex !important;
+        position: absolute !important;
+
+        top: 50% !important;
+        bottom: auto !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 30 !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        flex: none !important;
+        width: 28px !important;
+        height: 28px !important;
+        padding: 0 !important;
+
+        border: 1px solid #e9e6e0 !important;
+        border-radius: 50% !important;
+
+        background: #ffffff !important;
+        color: #233b2d !important;
+
+        font-size: 15px !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        cursor: pointer;
+    }
+
+    /* SETA ESQUERDA */
+    .plus-historias .plus-depoimentos-anterior {
+        left: -12px !important;
+        right: auto !important;
+    }
+
+    /* SETA DIREITA */
+    .plus-historias .plus-depoimentos-proximo {
+        right: -12px !important;
+        left: auto !important;
+    }
+}
+
+/* ==========================================
+   PLAQUINHAS DOURADAS + TEXTOS
+   DIFERENCIAIS PLUS SIZE - MOBILE
+========================================== */
+
+/* PLAQUINHAS DOURADAS MAIORES */
+.plus-diferenciais .plus-diferencial-card > img {
+    display: block !important;
+    position: absolute !important;
+
+    top: -28px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    width: 185px !important;
+    max-width: 185px !important;
+    height: 93px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    object-fit: cover !important;
+    background: #e5ca8e;
+    border-radius: 8px !important;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* TÍTULOS MAIS ELEGANTES */
+.plus-diferenciais .plus-diferencial-card h3 {
+    font-family: 'LANCEA', Georgia, serif !important;
+    font-size: 23px !important;
+    font-weight: 400 !important;
+    line-height: 1.3 !important;
+
+    color: #f5e5b6 !important;
+    text-align: center !important;
+
+    margin: 20px 0 14px !important;
+}
+
+/* DESCRIÇÕES MAIS LEGÍVEIS */
+.plus-diferenciais .plus-diferencial-card p {
+    font-family: 'Acherus Class', Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 1.7 !important;
+    letter-spacing: 0.1px !important;
+
+    color: #fff6dc !important;
+    text-align: center !important;
+
+    max-width: 270px;
+    margin: 0 auto !important;
+}
+
+
+/* ==========================================
+   SETAS DO CARROSSEL DE DIFERENCIAIS
+   DESKTOP, TABLET E CELULAR
+========================================== */
+
+/* Área que envolve os cartões e as setas */
+.plus-diferenciais .plus-diferenciais-carrossel {
+    position: relative;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Setas nas laterais dos cartões */
+.plus-diferenciais .plus-diferenciais-seta {
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    margin: 0;
+
+    border: 1px solid #e5ca8e;
+    border-radius: 50%;
+
+    background: #233b2d;
+    color: #e5ca8e;
+
+    font-size: 19px;
+    line-height: 1;
+    cursor: pointer;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* Esquerda */
+.plus-diferenciais .plus-diferenciais-anterior {
+    left: -12px;
+    right: auto;
+}
+
+/* Direita */
+.plus-diferenciais .plus-diferenciais-proximo {
+    right: -12px;
+    left: auto;
+}
+
+/* Efeito ao passar o mouse */
+.plus-diferenciais .plus-diferenciais-seta:hover {
+    background: #354d3e;
+    color: #ffffff;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 768px) {
+
+    .plus-diferenciais .plus-diferenciais-seta {
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+
+    .plus-diferenciais .plus-diferenciais-anterior {
+        left: -6px;
+    }
+
+    .plus-diferenciais .plus-diferenciais-proximo {
+        right: -6px;
+    }
+}
+
+
+/* DESKTOP: QUATRO CARTÕES VISÍVEIS */
+@media (min-width: 1025px) {
+    .plus-diferenciais-seta {
+        display: none !important;
+    }
+}
+
+/* TABLET E CELULAR: SETAS VISÍVEIS */
+@media (max-width: 1024px) {
+    .plus-diferenciais-seta {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* TESTE: TAMANHO DAS LETRAS DOS CARTÕES */
+
+.plus-diferenciais .plus-diferencial-card h3 {
+    font-size: 30px !important;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.plus-diferenciais .plus-diferencial-card p {
+    font-size: 19px !important;
+    line-height: 1.5;
+}
+.plus-diferenciais .plus-diferencial-card h3 {
+    font-size: 30px !important;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    padding-top: 12px;
+}
+
+/* ÍCONES PERSONALIZADOS DAS INFORMAÇÕES */
+
+.class-dados-contato .class-info-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+}
+
+.class-dados-contato .class-info-icone img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+/* RODAPÉ - DIREITOS AUTORAIS */
+
+.site-footer {
+    background: var(--verde);
+    color: var(--dourado-claro);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 16px;
+}

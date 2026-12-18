@@ -1,0 +1,515 @@
+
+/* BANNER PRINCIPAL - MADRINHAS */
+
+.madrinhas-hero {
+    width: 100%;
+    aspect-ratio: 2.65 / 1;
+    min-height: 0;
+    height: auto;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assents/images/banner-vestidos-madrinhas-scaled.webp");
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-color: #e9e5e2;
+}
+
+.madrinhas-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    min-height: 0;
+    height: 100%;
+
+    margin: 0 auto;
+    padding: 30px 7%;
+
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+/* CARTÃO VERDE TRANSPARENTE */
+
+.madrinhas-hero-card {
+    width: 45%;
+    max-width: 540px;
+    padding: 35px 32px;
+
+    box-sizing: border-box;
+    background: rgba(35, 59, 45, 0.78);
+    border-radius: 9px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.17);
+
+    text-align: center;
+}
+
+.madrinhas-hero-card {
+    width: 43%;
+    max-width: 460px;
+    padding: 26px 25px;
+
+    box-sizing: border-box;
+    background: rgba(35, 59, 45, 0.78);
+    border-radius: 9px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.17);
+    text-align: center;
+}
+
+.madrinhas-hero-card h1 {
+    margin: 0 0 15px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(23px, 2.5vw, 34px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #f3d8a3;
+}
+
+.madrinhas-hero-card p {
+    margin: 0 0 22px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #ffffff;
+}
+
+.madrinhas-hero-card p strong {
+    font-weight: 600;
+}
+
+/* BOTÃO DOURADO */
+
+.madrinhas-hero-botao {
+    display: inline-block;
+    padding: 13px 25px;
+
+    border-radius: 30px;
+    background: #e8c776;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    color: #233b2d;
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.madrinhas-hero-botao:hover {
+    background: #f4d995;
+    color: #233b2d;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .madrinhas-hero,
+    .madrinhas-hero-container {
+        min-height: 520px;
+    }
+
+    .madrinhas-hero-container {
+        padding: 35px;
+    }
+
+    .madrinhas-hero-card {
+        width: 52%;
+        padding: 30px 25px;
+    }
+
+    .madrinhas-hero-card h1 {
+        font-size: 32px;
+    }
+
+    .madrinhas-hero-card p {
+        font-size: 14px;
+    }
+}
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+    .madrinhas-hero {
+        min-height: 690px;
+        background-position: 64% 21%;
+    }
+
+    .madrinhas-hero-container {
+        min-height: 690px;
+        padding: 25px 18px;
+
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .madrinhas-hero-card {
+        width: 100%;
+        max-width: 430px;
+        padding: 27px 20px;
+    }
+
+    .madrinhas-hero-card h1 {
+        font-size: 29px;
+        margin-bottom: 17px;
+    }
+
+    .madrinhas-hero-card p {
+        font-size: 13px;
+        line-height: 1.55;
+        margin-bottom: 22px;
+    }
+
+    .madrinhas-hero-botao {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 600px) {
+    .madrinhas-hero {
+        aspect-ratio: auto;
+        min-height: 650px;
+        background-size: cover;
+        background-position: 64% 21%;
+    }
+
+    .madrinhas-hero-container {
+        min-height: 650px;
+        padding: 25px 18px;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .madrinhas-hero-card {
+        width: 100%;
+        max-width: 430px;
+        padding: 25px 20px;
+    }
+
+    .madrinhas-hero-card h1 {
+        font-size: 27px;
+    }
+
+    .madrinhas-hero-card p {
+        font-size: 13px;
+    }
+}
+
+
+/* ==========================================
+   COLEÇÃO MADRINHAS
+========================================== */
+
+.madrinhas-colecao {
+    padding: 35px 20px 45px;
+    background: #faf8f5;
+}
+
+.madrinhas-colecao-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 30px 25px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+.madrinhas-colecao h2 {
+    margin: 0 0 10px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 400;
+    color: #233b2d;
+}
+
+.madrinhas-colecao-descricao {
+    margin: 0 auto 20px;
+    max-width: 900px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* CARROSSEL */
+
+.madrinhas-carrossel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.madrinhas-carrossel-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.madrinhas-carrossel-trilho {
+    display: flex;
+    gap: 15px;
+    padding: 12px 3px 18px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.madrinhas-carrossel-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+.madrinhas-vestido {
+    position: relative;
+    flex: 0 0 calc((100% - 45px) / 4);
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 7px;
+    background: #eee;
+    overflow: hidden;
+    cursor: pointer;
+    scroll-snap-align: start;
+    box-shadow: 0 3px 9px rgba(0,0,0,.12);
+}
+
+.madrinhas-vestido img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: top;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    transition: transform .3s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .madrinhas-vestido:hover img {
+        transform: scale(1.05) translateZ(0);
+    }
+}
+
+.madrinhas-vestido-etiqueta {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    max-width: calc(100% - 24px);
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.95);
+    color: #233b2d;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* O BALÃO NÃO MUDA DE COR */
+
+.madrinhas-vestido:hover .madrinhas-vestido-etiqueta {
+    background: rgba(255,255,255,.95);
+    color: #233b2d;
+}
+
+.madrinhas-seta {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 45px;
+    border: 0;
+    background: transparent;
+    color: #233b2d;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.madrinhas-seta:hover {
+    color: #b38a58;
+}
+
+.madrinhas-agendar {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 27px;
+    background: #233b2d;
+    color: #fff;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.madrinhas-agendar:hover {
+    background: #365841;
+    color: #fff;
+}
+
+/* ==========================================
+   GALERIA EM TELA INTEIRA
+========================================== */
+
+.madrinhas-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,.94);
+}
+
+.madrinhas-modal.ativo {
+    display: flex;
+}
+
+.madrinhas-modal-midia {
+    width: calc(100% - 110px);
+    height: calc(100vh - 95px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.madrinhas-modal-midia img,
+.madrinhas-modal-midia video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.madrinhas-modal-fechar {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    z-index: 2;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.madrinhas-modal-seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 40px;
+    height: 50px;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.madrinhas-modal-anterior {
+    left: 10px;
+}
+
+.madrinhas-modal-proximo {
+    right: 10px;
+}
+
+.madrinhas-modal-whatsapp {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    border-radius: 30px;
+    background: #25d366;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.madrinhas-modal-whatsapp:hover {
+    background: #20bd5a;
+    color: #fff;
+}
+
+body.madrinhas-modal-aberto {
+    overflow: hidden;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .madrinhas-vestido {
+        flex-basis: calc((100% - 30px) / 3);
+    }
+}
+
+@media (max-width: 600px) {
+    .madrinhas-colecao {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao-container {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao h2 {
+        font-size: 26px;
+    }
+
+    .madrinhas-colecao-descricao {
+        font-size: 13px;
+    }
+
+    .madrinhas-carrossel {
+        gap: 3px;
+    }
+
+    .madrinhas-seta {
+        flex-basis: 23px;
+        width: 23px;
+    }
+
+    .madrinhas-vestido {
+        flex-basis: 80%;
+    }
+
+    .madrinhas-modal-midia {
+        width: calc(100% - 55px);
+        height: calc(100vh - 100px);
+    }
+
+    .madrinhas-modal-seta {
+        width: 25px;
+        font-size: 20px;
+    }
+
+    .madrinhas-modal-whatsapp {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .madrinhas-carrossel-trilho {
+        scroll-behavior: auto;
+    }
+
+    .madrinhas-vestido img {
+        transition: none;
+    }
+}

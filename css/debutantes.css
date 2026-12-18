@@ -1,0 +1,1962 @@
+
+/* ==========================================
+   CLASS BARBACENA
+   PÁGINA DEBUTANTES — COLEÇÃO 15 ANOS
+========================================== */
+
+
+/* ==========================================
+   1. BANNER PRINCIPAL
+========================================== */
+
+.debutantes-hero {
+    position: relative;
+    width: 100%;
+    min-height: 800px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assents/images/BANNER-DEBUTANTE-scaled.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+
+/* ==========================================
+   2. CONTAINER DO BANNER
+========================================== */
+
+.debutantes-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    min-height: 800px;
+
+    margin: 0 auto;
+    padding: 50px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+/* ==========================================
+   3. CAIXA VERDE — MOMENTO CLASS
+========================================== */
+
+.debutantes-hero-card {
+    width: 40%;
+    max-width: 530px;
+
+    padding: 35px 30px;
+
+    background-color: #233b2db8;
+
+    border-radius: 10px;
+
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+
+    text-align: center;
+    color: #F8DDB0;
+}
+
+
+/* ==========================================
+   4. TÍTULO
+========================================== */
+
+.debutantes-hero-card h1 {
+    margin: 0 0 25px;
+
+    font-family: 'Juana', Georgia, serif;
+    font-size: clamp(28px, 2.7vw, 39px);
+    font-weight: 400;
+    line-height: 1.25;
+
+    text-align: center;
+    color: #F8DDB0;
+}
+
+
+/* ==========================================
+   5. TEXTOS
+========================================== */
+
+.debutantes-hero-card p {
+    margin: 0 0 20px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.65;
+
+    text-align: center;
+    color: #F8DDB0;
+}
+
+.debutantes-hero-card strong {
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   6. BOTÃO DOURADO
+========================================== */
+
+.debutantes-hero-btn {
+    display: inline-block;
+
+    margin-top: 10px;
+    padding: 13px 24px;
+
+    background-color: #E7C369;
+    color: #22382B;
+
+    border: none;
+    border-radius: 50px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: px;
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    box-shadow: 3px 5px 9px rgba(0, 0, 0, 0.22);
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.debutantes-hero-btn:hover {
+    background-color: #F8DDB0;
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   7. TELAS INTERMEDIÁRIAS
+========================================== */
+
+@media (min-width: 769px) and (max-width: 1100px) {
+
+    .debutantes-hero {
+        min-height: 700px;
+        background-position: 58% center;
+    }
+
+    .debutantes-hero-container {
+        min-height: 700px;
+        padding: 35px 25px;
+    }
+
+    .debutantes-hero-card {
+        width: 48%;
+        padding: 28px 24px;
+    }
+
+    .debutantes-hero-card h1 {
+        font-size: 30px;
+    }
+
+    .debutantes-hero-card p {
+        font-size: 14px;
+    }
+}
+
+
+/* ==========================================
+   8. CELULARES
+========================================== */
+
+@media (max-width: 768px) {
+
+    .debutantes-hero {
+        min-height: 760px;
+        background-position: 63% 25%;
+        align-items: flex-end;
+    }
+
+    .debutantes-hero-container {
+        min-height: 760px;
+
+        padding: 25px 15px;
+
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .debutantes-hero-card {
+        width: 100%;
+        max-width: 500px;
+
+        padding: 25px 20px;
+    }
+
+    .debutantes-hero-card h1 {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    .debutantes-hero-card p {
+        font-size: 14px;
+        line-height: 1.55;
+        margin-bottom: 14px;
+    }
+
+    .debutantes-hero-btn {
+        font-size: 13px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* ==========================================
+   COLEÇÃO DE VESTIDOS DE DEBUTANTE
+========================================== */
+
+.deb-colecao {
+    width: 100%;
+    padding: 45px 30px;
+    background: #fdfcf9;
+    box-sizing: border-box;
+}
+
+.deb-colecao-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 35px 40px;
+
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   TÍTULO E DESCRIÇÃO - DESKTOP
+========================================== */
+
+@media (min-width: 769px) {
+
+    .deb-colecao .deb-colecao-container h2 {
+        display: block;
+        width: 100%;
+        max-width: none;
+
+        margin: 0 auto 18px;
+
+        font-family: 'Juana Regular Class', Georgia, serif;
+        font-size: 36px;
+        font-weight: 400;
+        line-height: 1.3;
+
+        text-align: center;
+        color: #22382B;
+    }
+
+    .deb-colecao .deb-colecao-descricao,
+    .deb-colecao .deb-colecao-container > p {
+        display: block;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+
+        margin: 0 auto 30px;
+        padding: 0;
+
+        font-family: 'Acherus Class Light', sans-serif;
+        font-size: 17px;
+        font-weight: 300;
+        line-height: 1.6;
+
+        text-align: center;
+        color: #22382B;
+
+        box-sizing: border-box;
+    }
+}
+
+/* ==========================================
+   CARROSSEL COLEÇÃO 15 ANOS
+========================================== */
+
+.deb-carrossel {
+    position: relative;
+    width: 100%;
+    padding: 0 45px;
+}
+
+.deb-carrossel-janela {
+    width: 100%;
+    overflow: hidden;
+}
+
+.deb-carrossel-trilho {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    transition: transform 0.55s ease;
+}
+
+/* CARDS DOS VESTIDOS */
+
+.deb-carrossel-trilho > .deb-vestido-card {
+    position: relative;
+    display: block;
+
+    flex: 0 0 30%;
+    min-width: 0;
+    aspect-ratio: 3 / 4;
+
+    overflow: hidden;
+    border-radius: 8px;
+    background: #eee;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* FOTOGRAFIAS */
+
+.deb-vestido-card > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transition: transform 0.6s ease;
+}
+
+.deb-vestido-card:hover > img {
+    transform: scale(1.05);
+}
+
+/* BOTÕES SOBRE AS FOTOS */
+
+.deb-vestido-card > .deb-ver-mais {
+    position: absolute;
+    z-index: 5;
+
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: inline-block;
+    width: auto;
+    max-width: 94%;
+
+    padding: 6px 12px;
+
+    background: #ffffff;
+    color: #22382B;
+
+    border: none;
+    border-radius: 30px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    opacity: 1;
+    visibility: visible;
+}
+
+.deb-vestido-card > .deb-ver-mais:hover {
+    background: #f8ddb0;
+    color: #22382B;
+}
+
+/* SETAS LATERAIS */
+
+.deb-carrossel > .deb-seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 45px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #98a69f;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.deb-carrossel > .deb-seta-anterior {
+    left: 0;
+}
+
+.deb-carrossel > .deb-seta-proxima {
+    right: 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1050px) {
+    .deb-carrossel-trilho > .deb-vestido-card {
+        flex-basis: calc((100% - 24px) / 3);
+    }
+}
+
+@media (max-width: 768px) {
+    .deb-carrossel {
+        padding: 0 25px;
+    }
+
+    .deb-carrossel-trilho > .deb-vestido-card {
+        flex-basis: calc((100% - 12px) / 2);
+    }
+}
+
+@media (max-width: 480px) {
+    .deb-carrossel-trilho > .deb-vestido-card {
+        flex-basis: 100%;
+    }
+}
+
+/* ==========================================
+   MODAL DE FOTOGRAFIAS
+========================================== */
+
+.deb-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+    background: rgba(0, 0, 0, .88);
+}
+
+.deb-modal.ativo {
+    display: flex;
+}
+
+.deb-modal-conteudo {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: min(100%, 850px);
+    max-height: 95vh;
+}
+
+#deb-modal-imagem {
+    display: block;
+    max-width: 100%;
+    max-height: 78vh;
+
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.deb-modal-fechar {
+    position: absolute;
+    top: -25px;
+    right: 0;
+
+    border: none;
+    background: transparent;
+    color: #fff;
+
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.deb-modal-anterior,
+.deb-modal-proxima {
+    position: absolute;
+    top: 45%;
+
+    border: none;
+    background: rgba(0, 0, 0, .5);
+    color: #fff;
+
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.deb-modal-anterior {
+    left: 0;
+}
+
+.deb-modal-proxima {
+    right: 0;
+}
+
+.deb-modal-experimentar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+
+    border-radius: 30px;
+    background: #e7c369;
+    color: #22382B;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* ==========================================
+   RESPONSIVIDADE DA COLEÇÃO
+========================================== */
+
+@media (max-width: 1050px) {
+    .deb-vestido-card {
+        flex-basis: calc((100% - 30px) / 3);
+    }
+}
+
+@media (max-width: 768px) {
+    .deb-colecao {
+        padding: 25px 12px;
+    }
+
+    .deb-colecao-container {
+        padding: 25px 12px;
+    }
+
+    .deb-carrossel {
+        padding: 0 25px;
+    }
+
+    .deb-vestido-card {
+        flex-basis: calc((100% - 15px) / 2);
+    }
+
+    .deb-colecao-descricao {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .deb-vestido-card {
+        flex-basis: 100%;
+    }
+
+    .deb-carrossel-trilho {
+        gap: 12px;
+    }
+
+    .deb-ver-mais {
+        font-size: 12px;
+    }
+}
+/* ==========================================
+   VÍDEOS DA GALERIA DE DEBUTANTES
+========================================== */
+
+#deb-modal-video {
+    display: none;
+    max-width: 100%;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    border-radius: 6px;
+    background: #000;
+}
+
+#deb-modal-imagem {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+}
+
+.deb-modal-experimentar {
+    background: #19cf65;
+    color: #fff;
+}
+
+.deb-modal-experimentar:hover {
+    background: #14b856;
+}
+
+
+/* ==========================================
+   HISTÓRIAS QUE SE TORNARAM UM MOMENTO CLASS
+========================================== */
+
+.deb-historias {
+    width: 100%;
+    padding: 35px 25px 55px;
+    background: #fdfcf9;
+}
+
+.deb-historias-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 35px 45px 45px;
+
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, .10);
+}
+
+.deb-historias h2 {
+    margin: 0 0 18px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    text-align: center;
+    color: #22382B;
+}
+
+/* TEXTO DE APRESENTAÇÃO DOS DEPOIMENTOS */
+
+.deb-historias-intro {
+    max-width: 1050px;
+    margin: 0 auto 40px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0;
+
+    text-align: center;
+    color: #22382B;
+}
+
+
+/* CARROSSEL */
+
+.deb-historias-carrossel {
+    position: relative;
+    padding: 0 45px;
+}
+
+.deb-historias-janela {
+    width: 100%;
+    overflow: hidden;
+}
+
+.deb-historias-trilho {
+    display: flex;
+    gap: 25px;
+    transition: transform .6s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* CARDS */
+
+
+.deb-depoimento {
+    position: relative;
+    flex: 0 0 calc((100% - 25px) / 2);
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 380px;
+    padding: 30px 30px;
+
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #f2f0eb;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.deb-estrelas {
+    color: #c49a50;
+    font-size: 18px;
+    letter-spacing: 3px;
+}
+
+.deb-aspas {
+    position: absolute;
+    top: 15px;
+    right: 22px;
+
+    color: #eee9e0;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1;
+}
+
+.deb-depoimento h3 {
+    margin: 20px 0 15px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #22382B;
+}
+
+.deb-depoimento-texto {
+    margin: 0 0 25px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.55;
+
+    color: #263c2f;
+}
+
+
+/* ==========================================
+   RODAPÉ DOS CARDS DE DEPOIMENTOS
+========================================== */
+
+.deb-depoimento-rodape {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: auto;
+    padding-top: 20px;
+
+    border-top: 1px solid #f1efea;
+}
+
+/* FOTO DA CLIENTE */
+
+.deb-depoimento-rodape img {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* NOME E IDENTIFICAÇÃO */
+
+.deb-depoimento-pessoa {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.deb-depoimento-pessoa strong {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #22382B;
+}
+
+.deb-depoimento-pessoa span {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* LINK LER MAIS */
+
+.deb-depoimento-rodape a {
+    margin-left: auto;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    color: #b38b4c;
+
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.deb-depoimento-rodape a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   SETAS DO CARROSSEL
+========================================== */
+
+.deb-historias-seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #eee;
+    border-radius: 50%;
+
+    background: #fff;
+    color: #22382B;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .10);
+    cursor: pointer;
+}
+
+.deb-historias-prev {
+    left: 0;
+}
+
+.deb-historias-next {
+    right: 0;
+}
+
+.deb-historias-seta:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .deb-historias {
+        padding: 25px 12px;
+    }
+
+    .deb-historias-container {
+        padding: 25px 12px;
+    }
+
+    .deb-historias-carrossel {
+        padding: 0 30px;
+    }
+
+    .deb-depoimento {
+        flex-basis: 100%;
+        min-height: 380px;
+        padding: 25px 20px;
+    }
+
+    .deb-historias-intro {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .deb-depoimento h3 {
+        font-size: 21px;
+    }
+
+    .deb-depoimento-texto {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .deb-depoimento-rodape img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .deb-depoimento-pessoa strong {
+        font-size: 16px;
+    }
+
+    .deb-depoimento-pessoa span {
+        font-size: 11px;
+    }
+
+    .deb-depoimento-rodape a {
+        font-size: 13px;
+    }
+
+    .deb-historias-seta {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+/* ==========================================
+   EFEITO HOVER NOS DEPOIMENTOS
+========================================== */
+
+.deb-depoimento {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Detalhe dourado na parte superior */
+.deb-depoimento::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 0;
+    height: 4px;
+    background: #c6a36b;
+    transform: translateX(-50%);
+    border-radius: 0 0 4px 4px;
+    transition: width 0.4s ease;
+}
+
+/* Movimento ao passar o mouse */
+.deb-depoimento:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(35, 56, 43, 0.13);
+}
+
+/* Linha dourada aparece */
+.deb-depoimento:hover::before {
+    width: 100%;
+}
+
+/* Evita cortar o cartão durante o movimento */
+.deb-historias-janela {
+    padding-top: 12px;
+    padding-bottom: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .deb-depoimento,
+    .deb-depoimento::before {
+        transition: none;
+    }
+
+    .deb-depoimento:hover {
+        transform: none;
+    }
+}
+/* Movimento suave dos cartões de depoimentos */
+
+.deb-historias .deb-depoimento {
+    position: relative;
+    transform: translateY(0);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    will-change: transform;
+}
+
+.deb-historias .deb-depoimento:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(35, 56, 43, 0.15);
+}
+
+
+/* ==========================================
+   EXPERIÊNCIA MOMENTO CLASS
+========================================== */
+
+.deb-experiencia {
+    width: 100%;
+    padding: 35px 25px 65px;
+    background: #f8f7f4;
+}
+
+/* CONVITE SUPERIOR */
+
+
+/* ==========================================
+   CONVITE - MOMENTO CLASS
+========================================== */
+
+.deb-experiencia-convite {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto 35px;
+    padding: 36px 24px 32px;
+
+    background: #ffffff;
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 18px rgba(35, 56, 43, 0.06);
+}
+
+/* TÍTULO */
+
+.deb-experiencia-convite h2 {
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(23px, 2.3vw, 32px);
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #22382b;
+
+    margin: 0 0 12px;
+}
+
+/* DESCRIÇÃO */
+
+ 
+.deb-experiencia-convite p {
+    max-width: 1050px;
+    margin: 0 auto 20px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+
+    text-align: center;
+    color: #22382b;
+}
+
+
+/* BOTÃO */
+
+.deb-experiencia-botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 43px;
+    padding: 11px 27px;
+
+    background: #22382b;
+    color: #d9bd7d;
+
+    border: 1px solid #22382b;
+    border-radius: 30px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.deb-experiencia-botao:hover {
+    background: #304c39;
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 16px rgba(35, 56, 43, 0.18);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .deb-experiencia-convite {
+        padding: 30px 18px;
+        margin-bottom: 35px;
+        border-radius: 9px;
+    }
+
+    .deb-experiencia-convite h2 {
+        font-size: 24px;
+        line-height: 1.35;
+    }
+
+    .deb-experiencia-convite p {
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .deb-experiencia-botao {
+        font-size: 12px;
+        padding: 12px 22px;
+    }
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.deb-experiencia-conteudo {
+    max-width: 1350px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.deb-experiencia-conteudo > h2 {
+    max-width: 950px;
+    margin: 0 auto 24px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(27px, 3vw, 43px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: #23382c;
+}
+
+.deb-experiencia-descricao {
+    max-width: 1060px;
+    margin: 0 auto 45px;
+    color: #29352d;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+
+
+
+/* ==========================================
+   QUATRO CARTÕES - CLASS DEBUTANTES
+========================================== */
+
+.deb-experiencia-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 40px 5px 20px;
+    box-sizing: border-box;
+}
+
+/* CARTÕES VERDES */
+
+.deb-experiencia-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+    min-height: 315px;
+    padding: 88px 20px 30px;
+
+    box-sizing: border-box;
+    background: #22382b;
+    border-radius: 8px;
+    text-align: center;
+    color: #fff;
+
+    box-shadow: 0 4px 9px rgba(0,0,0,.18);
+}
+
+/* PLACAS DOURADAS */
+
+.deb-experiencia-card .deb-experiencia-icone {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 185px;
+    height: 93px;
+    margin: 0;
+    padding: 0;
+
+    display: block;
+    background: transparent;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: none;
+}
+
+.deb-experiencia-card .deb-experiencia-icone img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+/* TÍTULOS */
+
+.deb-experiencia-card h3 {
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto 20px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #e5c984;
+    text-align: center;
+}
+
+/* DESCRIÇÕES */
+
+.deb-experiencia-card p {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #f4f0e6;
+    text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .deb-experiencia-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 65px 18px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .deb-experiencia-cards {
+        grid-template-columns: 1fr;
+        gap: 65px;
+    }
+
+    .deb-experiencia-card {
+        min-height: 315px;
+    }
+
+    .deb-experiencia-card .deb-experiencia-icone {
+        width: 160px;
+        height: 80px;
+    }
+
+    .deb-experiencia-card h3 {
+        font-size: 25px;
+    }
+
+    .deb-experiencia-card p {
+        font-size: 16px;
+    }
+}
+
+/* APRESENTAÇÃO DA ESTRUTURA CLASS */
+
+.deb-estrutura-intro {
+    max-width: 1200px;
+    margin: 0 auto 55px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.deb-estrutura-intro h2 {
+    max-width: 1100px;
+    margin: 0 auto 18px;
+
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #22382B;
+}
+
+.deb-estrutura-intro p {
+    max-width: 1050px;
+    margin: 0 auto;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #22382B;
+}
+
+@media (max-width: 768px) {
+    .deb-estrutura-intro {
+        margin-bottom: 40px;
+        padding: 0 15px;
+    }
+
+    .deb-estrutura-intro h2 {
+        font-size: 25px;
+    }
+
+    .deb-estrutura-intro p {
+        font-size: 15px;
+    }
+}
+
+/* ==========================================
+   AJUSTE FINAL - VESTIDO, FAQ, CONTATO E MAPA
+   PÁGINA DEBUTANTES
+========================================== */
+
+/* SEÇÃO SUPERIOR */
+
+body .class-momento {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 25px 12px;
+    background: #fdfcf9;
+    text-align: center;
+    overflow: hidden;
+}
+
+body .class-momento-conteudo {
+    position: relative;
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+body .class-momento h2 {
+    margin: 0 0 25px;
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #22382b;
+    text-align: center;
+}
+
+body .class-momento p {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #22382b;
+    text-align: center;
+}
+
+/* ÁREA DE DÚVIDAS E INFORMAÇÕES */
+
+body .class-rodape-info {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 30px 35px;
+    background: #fdfcf9;
+    overflow: hidden;
+}
+
+body .class-rodape-colunas {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 45px;
+    align-items: start;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+body .class-duvidas,
+body .class-informacoes {
+    min-width: 0;
+}
+
+/* TÍTULOS DAS DUAS COLUNAS */
+
+body .class-rodape-info h2 {
+    margin: 0 0 18px;
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #22382b;
+    text-align: center;
+}
+
+/* PERGUNTAS FREQUENTES */
+
+body .class-faq-lista {
+    width: 100%;
+}
+
+body .class-faq-item {
+    border-bottom: 1px solid rgba(34, 56, 43, 0.15);
+}
+
+body .class-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #22382b;
+
+    cursor: pointer;
+}
+
+body .class-faq-resposta {
+    padding: 0 0 15px;
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #22382b;
+}
+
+/* INFORMAÇÕES */
+
+body .class-dados-contato {
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #22382b;
+}
+
+body .class-dados-contato p {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    margin: 0 0 3px;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+body .class-info-icone {
+    flex-shrink: 0;
+    width: 18px;
+    line-height: 1.45;
+}
+
+/* CONVITE PARA WHATSAPP */
+
+body .class-contato-convite {
+    margin-top: 18px;
+    text-align: center;
+}
+
+body .class-contato-convite h3 {
+    margin: 0 0 12px;
+    font-family: 'Juana Regular Class', Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #22382b;
+    text-align: center;
+}
+
+body .class-contato-convite p {
+    max-width: 580px;
+    margin: 0 auto 18px;
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #22382b;
+    text-align: center;
+}
+
+/* BOTÃO */
+
+body .class-whatsapp-botao {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 50px;
+    background: #22382b;
+    color: #fff;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.16);
+}
+
+body .class-whatsapp-botao:hover {
+    background: #304c39;
+    color: #fff;
+}
+
+/* MAPA */
+
+body .class-mapa {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #fdfcf9;
+}
+
+body .class-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 500px;
+    border: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    body .class-rodape-colunas {
+        column-gap: 25px;
+    }
+
+    body .class-momento h2 {
+        font-size: 30px;
+    }
+
+    body .class-rodape-info h2 {
+        font-size: 24px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+    body .class-momento {
+        padding: 30px 18px 18px;
+    }
+
+    body .class-momento h2 {
+        font-size: 27px;
+        margin-bottom: 18px;
+    }
+
+    body .class-momento p {
+        font-size: 15px;
+    }
+
+    body .class-rodape-info {
+        padding: 20px 18px 35px;
+    }
+
+    body .class-rodape-colunas {
+        grid-template-columns: 1fr;
+        row-gap: 35px;
+    }
+
+    body .class-rodape-info h2 {
+        font-size: 24px;
+    }
+
+    body .class-faq-item summary {
+        font-size: 15px;
+    }
+
+    body .class-dados-contato {
+        font-size: 14px;
+    }
+
+    body .class-contato-convite h3 {
+        font-size: 24px;
+    }
+
+    body .class-contato-convite p {
+        font-size: 15px;
+    }
+
+    body .class-mapa iframe {
+        height: 380px;
+    }
+}
+
+/* ==========================================
+   DEPOIMENTOS 15 ANOS - MOBILE
+   TAMANHO ORIGINAL + DOURADO PERMANENTE
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* Área dos depoimentos */
+    .deb-historias .deb-historias-container {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    .deb-historias .deb-historias-carrossel {
+        position: relative;
+        width: 100%;
+        padding: 0 4px !important;
+        box-sizing: border-box;
+    }
+
+    .deb-historias .deb-historias-janela {
+        width: 100%;
+        overflow: hidden;
+        padding-top: 12px;
+        padding-bottom: 20px;
+    }
+
+    .deb-historias .deb-historias-trilho {
+        align-items: flex-start;
+    }
+
+    /* Cartão maior */
+    .deb-historias .deb-depoimento {
+        position: relative;
+        box-sizing: border-box !important;
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        height: auto !important;
+        min-height: 330px !important;
+        padding: 22px 18px !important;
+        border-radius: 12px !important;
+        overflow: hidden;
+        text-align: left !important;
+        box-shadow: 0 8px 22px rgba(35, 56, 43, .10);
+    }
+
+    /* Linha dourada sempre visível */
+    .deb-historias .deb-depoimento::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        height: 4px;
+        background: #c6a36b;
+        transform: none !important;
+        border-radius: 0;
+    }
+
+    /* Estrelas */
+    .deb-historias .deb-estrelas {
+        font-size: 15px !important;
+        letter-spacing: 3px !important;
+        margin-bottom: 12px !important;
+    }
+
+    /* Aspas */
+    .deb-historias .deb-aspas {
+        font-size: 38px !important;
+    }
+
+    /* Título */
+    .deb-historias .deb-depoimento h3 {
+        font-family: 'LANCEA', Georgia, serif !important;
+        font-size: 18px !important;
+        font-weight: 400 !important;
+        line-height: 1.4 !important;
+        margin: 12px 0 !important;
+        text-align: left !important;
+    }
+
+    /* Texto */
+    .deb-historias .deb-depoimento-texto {
+        font-family: 'Acherus Class', Arial, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        line-height: 1.65 !important;
+        letter-spacing: 0 !important;
+        text-align: left !important;
+        flex: none !important;
+        margin: 0 0 18px !important;
+    }
+
+    /* Rodapé do cartão */
+    .deb-historias .deb-depoimento-rodape {
+        display: flex !important;
+        align-items: center !important;
+        gap: 9px !important;
+        margin-top: 16px !important;
+        padding-top: 14px !important;
+    }
+
+    /* Foto */
+    .deb-historias .deb-depoimento-rodape img {
+        width: 42px !important;
+        height: 42px !important;
+        flex-shrink: 0;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    /* Nome */
+    .deb-historias .deb-depoimento-pessoa {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+        gap: 3px;
+    }
+
+    /* Ler mais */
+    .deb-historias .deb-depoimento-rodape a {
+        font-size: 11px !important;
+        white-space: nowrap;
+    }
+
+    /* Setinhas preservadas */
+    .deb-historias .deb-historias-seta {
+        display: flex !important;
+        z-index: 20 !important;
+    }
+}
+
+/* ==========================================
+   DIFERENCIAIS DEBUTANTES - CARROSSEL MOBILE
+   CARTÕES GRANDES + SETINHAS
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* ÁREA DO CARROSSEL */
+    .deb-experiencia-carrossel-mobile {
+        position: relative !important;
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    /* TRILHO DOS CARTÕES */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-cards {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        grid-template-columns: none !important;
+        align-items: stretch !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 45px 8px 25px !important;
+
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .deb-experiencia-cards::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* CARTÕES VERDES MAIORES */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-card {
+        position: relative !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        box-sizing: border-box !important;
+
+        flex: 0 0 94% !important;
+        width: 94% !important;
+        min-width: 94% !important;
+        max-width: none !important;
+
+        height: 290px !important;
+        min-height: 290px !important;
+
+        padding: 75px 22px 28px !important;
+        margin: 0 !important;
+
+        background: #22382b !important;
+        border-radius: 6px !important;
+        text-align: center !important;
+
+        scroll-snap-align: start;
+        transform: none !important;
+
+        box-shadow: 0 4px 9px rgba(0,0,0,0.18);
+    }
+
+    /* PLAQUINHA DOURADA */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-card
+    .deb-experiencia-icone {
+        position: absolute !important;
+        top: -24px !important;
+        left: 50% !important;
+
+        transform: translateX(-50%) !important;
+
+        width: 170px !important;
+        height: 85px !important;
+        padding: 0 !important;
+
+        border-radius: 7px !important;
+        overflow: hidden;
+    }
+
+    /* IMAGEM DO ÍCONE */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-icone img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: fill !important;
+    }
+
+    /* TÍTULO */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-card h3 {
+        font-family: 'LANCEA', Georgia, serif !important;
+        font-size: 22px !important;
+        font-weight: 400 !important;
+        line-height: 1.25 !important;
+
+        margin: 10px 0 14px !important;
+        color: #e5c984 !important;
+    }
+
+    /* DESCRIÇÃO */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-card p {
+        font-family: 'Acherus Class', Arial, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        line-height: 1.5 !important;
+
+        margin: 0 !important;
+        color: #f4f0e6 !important;
+    }
+
+    /* SETINHAS SOBRE OS CARTÕES */
+    .deb-experiencia-carrossel-mobile
+    .deb-experiencia-carrossel-seta {
+        display: flex !important;
+        position: absolute !important;
+
+        top: 55% !important;
+        bottom: auto !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 50 !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: 32px !important;
+        height: 32px !important;
+        padding: 0 !important;
+
+        border: none !important;
+        border-radius: 50% !important;
+
+        background: #22382b !important;
+        color: #e5c984 !important;
+
+        font-size: 17px !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,.2);
+        cursor: pointer;
+    }
+
+    /* SETA ESQUERDA */
+    .deb-experiencia-carrossel-prev {
+        left: 2px !important;
+        right: auto !important;
+    }
+
+    /* SETA DIREITA */
+    .deb-experiencia-carrossel-next {
+        right: 2px !important;
+        left: auto !important;
+    }
+}
+
+/* ESCONDER SETAS NO COMPUTADOR */
+@media (min-width: 769px) {
+    .deb-experiencia-carrossel-seta {
+        display: none !important;
+    }
+}
+
+.deb-colecao .deb-colecao-container > .deb-colecao-descricao {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    min-width: 0;
+    margin: 0 auto 28px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.5;
+    text-align: center;
+    color: #22382B;
+}
+
+/* ==========================================
+   AJUSTE DA DESCRIÇÃO DA COLEÇÃO - DESKTOP
+========================================== */
+
+@media (min-width: 769px) {
+
+    .deb-colecao-container > p.deb-colecao-descricao {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+
+        margin: 0 auto 28px !important;
+        padding: 0 !important;
+
+        font-size: 20px !important;
+        line-height: 1.5 !important;
+        text-align: center !important;
+    }
+
+}
+
+/* PONTO DE EXCLAMAÇÃO DOS DEPOIMENTOS */
+
+.deb-depoimento h3 .exclamacao {
+    font-family: Arial, sans-serif !important;
+    font-size: 1em;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ==========================================
+   ÍCONES DA SEÇÃO INFORMAÇÕES
+========================================== */
+
+.class-dados-contato p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.class-dados-contato .class-info-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    margin-top: 2px;
+}
+
+.class-dados-contato .class-info-icone img {
+    display: block;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}

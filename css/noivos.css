@@ -1,0 +1,1945 @@
+
+/* ==========================================
+   CLASS BARBACENA - NOIVOS
+========================================== */
+
+/* LINKS DO CABEÇALHO */
+
+.site-header .main-nav > a,
+.site-header .main-nav > a:visited,
+.site-header .main-nav > a:hover,
+.site-header .main-nav > a:active,
+.site-header .dropdown-toggle {
+    color: #f3d8a3;
+    text-decoration: none;
+}
+
+/* ÍCONES DO CABEÇALHO */
+
+.site-header .header-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #f3d8a3;
+    color: #233b2d;
+    text-decoration: none;
+}
+
+.site-header .header-social a i {
+    font-size: 13px;
+    color: inherit;
+}
+
+
+/* ==========================================
+   BANNER NOIVOS - BASEADO NO ORIGINAL
+========================================== */
+
+.noivos-hero {
+    position: relative;
+    width: 100%;
+    height: 585px;
+    min-height: 585px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assents/images/banner-ternos-noivos-scaled.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #a49b93;
+}
+
+.noivos-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    height: 100%;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 0 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.noivos-hero-card {
+    flex: 0 0 378px;
+    width: 378px;
+    max-width: 100%;
+    margin: 0;
+    padding: 22px 20px 18px;
+    box-sizing: border-box;
+
+    background-color: rgba(35, 59, 45, 0.82);
+    border-radius: 7px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .16);
+    text-align: center;
+}
+
+.noivos-hero-card h1 {
+    margin: 0 0 16px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #f3d8a3;
+}
+
+.noivos-hero-card p {
+    margin: 0 0 18px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.4;
+    color: #fff;
+}
+
+.noivos-hero-card p strong {
+    color: inherit;
+    font-weight: 600;
+}
+
+.noivos-hero-botao {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 50px;
+    background: #e8c776;
+    color: #233b2d;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 5px 0 rgba(0,0,0,.18);
+    transition: background-color .3s ease;
+}
+
+.noivos-hero-botao:hover {
+    background: #f3d996;
+    color: #233b2d;
+}
+
+@media (max-width: 900px) {
+    .noivos-hero {
+        height: 550px;
+        min-height: 550px;
+    }
+
+    .noivos-hero-card {
+        flex-basis: 350px;
+        width: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+   
+/* BANNER PRINCIPAL - NOIVOS */
+.noivos-hero {
+    position: relative;
+    width: 100%;
+    height: 800px;
+    min-height: 800px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assents/images/banner-ternos-noivos-scaled.webp");
+    background-size: cover;
+    background-position: 62% 15%;
+    background-repeat: no-repeat;
+    background-color: #a49b93;
+}
+
+.noivos-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    height: 100%;
+    min-height: 800px;
+
+    margin: 0 auto;
+    padding: 35px 7%;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+    .noivos-hero-card {
+        flex: 0 1 350px;
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .noivos-hero-card h1 {
+        font-size: 25px;
+    }
+
+    .noivos-hero-card p {
+        font-size: 13px;
+    }
+
+    .noivos-hero-botao {
+        font-size: 12px;
+    }
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+.class-footer {
+    width: 100%;
+    padding: 25px 20px 30px;
+    box-sizing: border-box;
+    background: #233b2d;
+    color: #f3d8a3;
+}
+
+.class-footer-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+
+    text-align: center;
+}
+
+.class-footer-logo img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.class-footer-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.class-footer-menu a,
+.class-footer-menu a:visited {
+    color: #f3d8a3;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.class-footer-menu a:hover {
+    color: #ffffff;
+}
+
+.class-footer-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.class-footer-redes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+
+    background: #f3d8a3;
+    color: #233b2d;
+    text-decoration: none;
+}
+
+.class-footer-redes a:hover {
+    background: #ffffff;
+    color: #233b2d;
+}
+
+.class-footer-redes a i {
+    color: inherit;
+    font-size: 13px;
+}
+
+.class-footer-privacidade p {
+    margin: 0;
+    font-size: 13px;
+    color: #f3d8a3;
+}
+
+.class-footer-privacidade a,
+.class-footer-privacidade a:visited {
+    color: #f3d8a3;
+    text-decoration: underline;
+}
+
+.noivos-footer-direitos {
+    margin: 20px 0 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 11px;
+    color: #f3d8a3;
+}
+
+    
+
+/* ==========================================
+   BANNER PRINCIPAL - NOIVOS
+========================================== */
+
+
+/* ==========================================
+   BANNER PRINCIPAL - NOIVOS
+========================================== */
+
+.noivos-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: calc(100vh - 54px);
+    min-height: 585px;
+
+    background-image: url("../assents/images/banner-ternos-noivos-scaled.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    box-sizing: border-box;
+}
+
+/* CONTAINER DO BANNER */
+
+.noivos-hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    max-width: 1420px;
+    height: 100%;
+
+    margin: 0 auto;
+    padding: 0 25px;
+    box-sizing: border-box;
+}
+
+
+
+/* ==========================================
+   CARTÃO VERDE - NOIVOS
+   PROPORÇÕES DO ORIGINAL
+========================================== */
+
+.noivos-hero-card {
+    flex: 0 0 504px;
+    width: 504px;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    padding: 30px 26px 24px;
+
+    background-color: #233b2db8;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.noivos-hero-card h1 {
+    margin: 0 0 20px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    color: #f3d8a3;
+    text-align: center;
+}
+
+/* DESCRIÇÃO */
+
+.noivos-hero-card p {
+    margin: 0 0 24px;
+
+    font-family: 'Acherus Class Light', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.4;
+
+    color: #f8ddb0;
+    text-align: center;
+}
+
+.noivos-hero-card p strong {
+    color: inherit;
+    font-weight: 600;
+}
+
+/* BOTÃO DOURADO */
+
+.noivos-hero-botao {
+    display: inline-block;
+
+    padding: 13px 19px;
+    border: none;
+    border-radius: 50px;
+
+    background-color: #e8c776;
+    color: #233b2d;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    text-decoration: none;
+
+    box-shadow: 0 5px 0 rgba(0, 0, 0, 0.18);
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.noivos-hero-botao:hover {
+    background-color: #f3d996;
+    color: #233b2d;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   RESPONSIVIDADE DO CARTÃO
+========================================== */
+
+@media (max-width: 900px) {
+    .noivos-hero-card {
+        flex: 0 1 420px;
+        width: 420px;
+    }
+
+    .noivos-hero-card h1 {
+        font-size: 32px;
+    }
+
+    .noivos-hero-card p {
+        font-size: 17px;
+    }
+
+    .noivos-hero-botao {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .noivos-hero-card {
+        flex: 0 1 100%;
+        width: 100%;
+        padding: 24px 18px;
+    }
+
+    .noivos-hero-card h1 {
+        font-size: 27px;
+    }
+
+    .noivos-hero-card p {
+        font-size: 15px;
+    }
+
+    .noivos-hero-botao {
+        font-size: 13px;
+        padding: 12px 16px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE DO BANNER
+========================================== */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .noivos-hero {
+        height: 600px;
+        min-height: 600px;
+        background-position: 55% center;
+    }
+
+    .noivos-hero-card {
+        flex-basis: 350px;
+        width: 350px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+    .noivos-hero {
+        height: auto;
+        min-height: 560px;
+        background-position: 62% center;
+    }
+
+    .noivos-hero-container {
+        min-height: 560px;
+        padding: 25px 15px;
+        align-items: flex-end;
+    }
+
+    .noivos-hero-card {
+        flex: 0 1 350px;
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .noivos-hero-card h1 {
+        font-size: 25px;
+    }
+
+    .noivos-hero-card p {
+        font-size: 13px;
+    }
+
+    .noivos-hero-botao {
+        font-size: 12px;
+    }
+}
+
+/* TELAS MUITO PEQUENAS */
+
+@media (max-width: 380px) {
+    .noivos-hero-card {
+        padding: 20px 14px;
+    }
+
+    .noivos-hero-card h1 {
+        font-size: 23px;
+    }
+}
+
+
+
+/* ==========================================
+   COLEÇÃO DE TERNOS - NOIVOS
+========================================== */
+
+.noivos-colecao {
+    width: 100%;
+    padding: 20px 24px 35px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+.noivos-colecao-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 30px 25px 35px;
+    box-sizing: border-box;
+
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, .13);
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.noivos-colecao h2 {
+    margin: 0 0 10px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+/* TEXTO INTRODUTÓRIO */
+
+.noivos-colecao-intro {
+    max-width: 1200px;
+    margin: 0 auto 28px;
+
+    font-family: 'Acherus Class Light', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #344b3e;
+}
+
+/* ESTRUTURA DO CARROSSEL */
+
+.noivos-carrossel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.noivos-carrossel-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.noivos-carrossel-trilho {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+
+    width: 100%;
+    padding: 8px 3px 18px;
+    box-sizing: border-box;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.noivos-carrossel-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARTÕES DOS TERNOS */
+
+.noivos-terno {
+    position: relative;
+
+    flex: 0 0 28%;
+    min-width: 0;
+
+    padding: 0;
+    border: none;
+    border-radius: 9px;
+
+    background: #eae5df;
+    overflow: hidden;
+    cursor: pointer;
+    scroll-snap-align: start;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .16);
+}
+
+/* FOTOGRAFIAS */
+
+.noivos-terno img {
+    display: block;
+    width: 100%;
+    height: 470px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transform: scale(1);
+    transition: transform 1.2s ease-in-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .noivos-terno:hover img {
+        transform: scale(1.025);
+    }
+}
+
+/* ETIQUETA BRANCA */
+
+.noivos-terno-etiqueta {
+    position: absolute;
+    bottom: 12px;
+    left: 10px;
+
+    max-width: calc(100% - 20px);
+    padding: 8px 14px;
+
+    border-radius: 25px;
+    background: #fff;
+    color: #233b2d;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* SETAS */
+
+.noivos-carrossel-seta {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 50px;
+
+    padding: 0;
+    border: 0;
+    background: transparent;
+
+    color: #96a19a;
+    font-size: 30px;
+    cursor: pointer;
+
+    transition: color .25s ease;
+}
+
+.noivos-carrossel-seta:hover {
+    color: #233b2d;
+}
+
+/* RESPONSIVIDADE DA COLEÇÃO */
+
+@media (max-width: 1100px) {
+    .noivos-terno {
+        flex-basis: 32%;
+    }
+
+    .noivos-terno img {
+        height: 420px;
+    }
+}
+
+@media (max-width: 900px) {
+    .noivos-colecao h2 {
+        font-size: 31px;
+    }
+
+    .noivos-colecao-intro {
+        font-size: 15px;
+    }
+
+    .noivos-terno {
+        flex-basis: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .noivos-colecao {
+        padding: 20px 10px 30px;
+    }
+
+    .noivos-colecao-container {
+        padding: 25px 12px;
+    }
+
+    .noivos-colecao h2 {
+        font-size: 26px;
+    }
+
+    .noivos-colecao-intro {
+        font-size: 14px;
+    }
+
+    .noivos-carrossel {
+        gap: 4px;
+    }
+
+    .noivos-carrossel-seta {
+        flex-basis: 23px;
+        width: 23px;
+        font-size: 23px;
+    }
+
+    .noivos-terno {
+        flex-basis: 85%;
+    }
+
+    .noivos-terno img {
+        height: 390px;
+    }
+
+    .noivos-terno-etiqueta {
+        font-size: 11px;
+        padding: 7px 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .noivos-carrossel-trilho {
+        scroll-behavior: auto;
+    }
+
+    .noivos-terno img {
+        transition: none;
+    }
+}
+
+
+/* ==========================================
+   GALERIA AMPLIADA - NOIVOS
+========================================== */
+
+.noivos-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 60px;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.94);
+}
+
+.noivos-modal.ativo {
+    display: flex;
+}
+
+/* CONTEÚDO SEM CAIXA BRANCA */
+
+.noivos-modal-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    overflow: visible;
+    text-align: center;
+}
+
+/* ESCONDER TÍTULO E CONTADOR */
+
+.noivos-modal-titulo,
+.noivos-modal-contador {
+    display: none;
+}
+
+/* FOTOGRAFIA CENTRALIZADA */
+
+.noivos-modal-midia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: calc(100dvh - 115px);
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.noivos-modal-midia img,
+.noivos-modal-midia video {
+    display: block;
+
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: calc(100dvh - 115px);
+
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+/* BOTÃO DOURADO ABAIXO DA FOTO */
+
+.noivos-modal-whatsapp {
+    position: static;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: max-content;
+    max-width: 100%;
+    min-height: 40px;
+
+    margin: 14px auto 0;
+    padding: 10px 24px;
+    box-sizing: border-box;
+
+    transform: none;
+
+    background: #e8c776;
+    color: #233b2d;
+
+    border: none;
+    border-radius: 50px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    text-align: center;
+    text-decoration: none;
+    white-space: normal;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .18);
+
+    transition: background-color .3s ease;
+}
+
+.noivos-modal-whatsapp:hover {
+    background: #f3d58b;
+    color: #233b2d;
+    transform: none;
+}
+
+/* FECHAR MODAL */
+
+.noivos-modal-fechar {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    z-index: 5;
+
+    border: none;
+    background: transparent;
+    color: #fff;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* SETAS LATERAIS */
+
+.noivos-modal-seta {
+    position: absolute;
+    top: 50%;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    padding: 0;
+
+    transform: translateY(-50%);
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, .55);
+    color: #fff;
+
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.noivos-modal-anterior {
+    left: 15px;
+}
+
+.noivos-modal-proximo {
+    right: 15px;
+}
+
+.noivos-modal-seta:hover {
+    background: rgba(0, 0, 0, .8);
+}
+
+body.noivos-modal-aberto {
+    overflow: hidden;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .noivos-modal {
+        padding: 15px 42px;
+    }
+
+    .noivos-modal-midia,
+    .noivos-modal-midia img,
+    .noivos-modal-midia video {
+        max-height: calc(100dvh - 120px);
+    }
+
+    .noivos-modal-whatsapp {
+        margin-top: 12px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .noivos-modal-seta {
+        width: 30px;
+        height: 38px;
+        font-size: 23px;
+    }
+
+    .noivos-modal-anterior {
+        left: 5px;
+    }
+
+    .noivos-modal-proximo {
+        right: 5px;
+    }
+
+    .noivos-modal-fechar {
+        top: 12px;
+        right: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .noivos-modal-whatsapp {
+        transition: none;
+    }
+}
+
+
+/* ==========================================
+   DIFERENCIAIS - NOIVOS
+========================================== */
+
+.noivos-diferenciais,
+.noivos-contato {
+    background: #faf8f5;
+    padding: 12px 15px;
+}
+
+.noivos-diferenciais-container,
+.noivos-contato-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 28px 25px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .13);
+    text-align: center;
+}
+
+.noivos-diferenciais h2,
+.noivos-contato h2 {
+    margin: 0 0 10px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(23px, 2.5vw, 30px);
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+.noivos-diferenciais-intro,
+.noivos-contato-intro {
+    max-width: 850px;
+    margin: 0 auto 28px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 12px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+
+/* ==========================================
+   DIFERENCIAIS - NOIVOS
+   AJUSTE PARA O VISUAL ORIGINAL
+========================================== */
+
+.noivos-diferenciais {
+    padding: 12px 24px 14px;
+    background: #faf8f5;
+}
+
+.noivos-diferenciais .noivos-diferenciais-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 28px 12px 12px;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, .13);
+    text-align: center;
+}
+
+.noivos-diferenciais h2 {
+    margin: 0 0 14px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+.noivos-diferenciais .noivos-diferenciais-intro {
+    max-width: 1200px;
+    margin: 0 auto 38px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #233b2d;
+}
+
+
+.noivos-diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    padding: 24px 0 0;
+    align-items: stretch;
+}
+
+.noivos-diferencial-card {
+    position: relative;
+    min-height: 400px;
+    padding: 62px 20px 28px;
+    box-sizing: border-box;
+    background: #233b2d;
+    border-radius: 9px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .18);
+    text-align: center;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.noivos-diferencial-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, .24);
+}
+
+.noivos-diferencial-icone {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 70px;
+    overflow: hidden;
+    background: #dfbf80;
+    border-radius: 9px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+}
+
+.noivos-diferencial-icone img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.noivos-diferencial-icone i {
+    font-size: 43px;
+    color: #233b2d;
+}
+
+/* TEXTOS DOS CARTÕES */
+
+.noivos-diferencial-card h3 {
+    margin: 0 0 22px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #f3d8a3;
+}
+
+.noivos-diferencial-card p {
+    margin: 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 25px;
+    font-weight: 300;
+    line-height: 1.55;
+    color: #fff6dc;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+    .noivos-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .noivos-diferenciais {
+        padding: 20px 12px;
+    }
+
+    .noivos-diferenciais .noivos-diferenciais-container {
+        padding: 25px 15px;
+    }
+
+    .noivos-diferenciais h2 {
+        font-size: 27px;
+    }
+
+    .noivos-diferenciais .noivos-diferenciais-intro {
+        font-size: 15px;
+        margin-bottom: 35px;
+    }
+
+    .noivos-diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .noivos-diferencial-card {
+        min-height: 280px;
+    }
+
+    .noivos-diferencial-card h3 {
+        font-size: 24px;
+    }
+
+    .noivos-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+
+/* ==========================================
+   CONTATO E DÚVIDAS — NOIVOS
+========================================== */
+
+.noivos-contato {
+    width: 100%;
+    padding: 15px 24px 35px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+.noivos-contato-container {
+    width: 100%;
+    max-width: 1420px;
+    margin: 0 auto;
+    padding: 35px 28px 40px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, .10);
+}
+
+/* TÍTULO E DESCRIÇÃO DA SEÇÃO */
+
+.noivos-contato h2 {
+    max-width: 1200px;
+    margin: 0 auto 18px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    text-align: center;
+    color: #233b2d;
+}
+
+/* COLUNAS */
+
+.noivos-contato-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 45px;
+    width: 100%;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.noivos-faq,
+.noivos-informacoes {
+    min-width: 0;
+}
+
+/* TÍTULOS DAS COLUNAS */
+
+.noivos-faq h3,
+.noivos-informacoes h3 {
+    margin: 0 0 22px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.3;
+    text-align: center;
+    color: #233b2d;
+}
+
+/* ==========================================
+   PERGUNTAS FREQUENTES
+========================================== */
+
+.noivos-faq details {
+    border-bottom: 1px solid #e2ded6;
+}
+
+.noivos-faq summary {
+    position: relative;
+    padding: 17px 28px 17px 0;
+    list-style: none;
+    cursor: pointer;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #233b2d;
+}
+
+.noivos-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.noivos-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 19px;
+    color: #233b2d;
+}
+
+.noivos-faq details[open] summary::after {
+    content: "−";
+}
+
+.noivos-faq details p {
+    margin: 0;
+    padding: 0 10px 17px 0;
+
+    font-family: 'Acherus Class Light', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+/* ==========================================
+   INFORMAÇÕES
+========================================== */
+
+.noivos-informacoes p {
+    margin: 0 0 9px;
+    font-family: 'Acherus Class Light', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #344b3e;
+}
+
+.noivos-informacoes p i {
+    margin-right: 5px;
+    color: #233b2d;
+}
+
+.noivos-informacoes strong {
+    color: #233b2d;
+}
+
+.noivos-informacoes a:not(.noivos-contato-botao) {
+    color: #233b2d;
+    text-decoration: underline;
+}
+
+.noivos-informacoes h3:not(:first-child) {
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+.noivos-informacoes-chamada {
+    text-align: center;
+}
+
+/* ==========================================
+   BOTÃO WHATSAPP
+========================================== */
+
+.noivos-contato-botao,
+.noivos-contato-botao:visited {
+    display: table;
+    margin: 22px auto 0;
+    padding: 13px 25px;
+
+    background: #233b2d;
+    border-radius: 30px;
+    color: #ffffff;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .13);
+    transition: background-color .3s ease;
+}
+
+.noivos-contato-botao:hover {
+    background: #365841;
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   MAPA - PADRÃO CLASS
+========================================== */
+
+.class-mapa {
+    position: relative;
+    display: block;
+    clear: both;
+
+    width: 100%;
+    max-width: none;
+    height: 500px;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.class-mapa iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .noivos-contato {
+        padding: 15px 15px 30px;
+    }
+
+    .noivos-contato-container {
+        padding: 30px 22px;
+    }
+
+    .noivos-contato h2 {
+        font-size: 31px;
+    }
+
+    .noivos-contato-grid {
+        gap: 25px;
+    }
+
+    .noivos-faq h3,
+    .noivos-informacoes h3 {
+        font-size: 23px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+    .noivos-contato {
+        padding: 15px 12px 25px;
+    }
+
+    .noivos-contato-container {
+        padding: 25px 15px;
+    }
+
+    .noivos-contato h2 {
+        font-size: 27px;
+    }
+
+    .noivos-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-top: 30px;
+    }
+
+    .noivos-faq h3,
+    .noivos-informacoes h3 {
+        font-size: 23px;
+    }
+
+    .noivos-faq summary {
+        font-size: 14px;
+        padding: 15px 25px 15px 0;
+    }
+
+    .noivos-faq details p,
+    .noivos-informacoes p {
+        font-size: 14px;
+    }
+
+    .noivos-contato-botao {
+        font-size: 13px;
+        padding: 12px 22px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CARDS E CONTATO
+========================================== */
+
+@media (max-width: 850px) {
+
+    .noivos-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 12px;
+    }
+
+    .noivos-contato-grid {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .noivos-diferenciais,
+    .noivos-contato {
+        padding: 12px 10px;
+    }
+
+    .noivos-diferenciais-container,
+    .noivos-contato-container {
+        padding: 28px 15px;
+    }
+
+    .noivos-diferenciais h2,
+    .noivos-contato h2 {
+        font-size: 25px;
+    }
+
+    .noivos-diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .noivos-diferencial-card {
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .noivos-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - MAPA
+========================================== */
+
+@media (max-width: 768px) {
+
+    .class-mapa {
+        height: 380px;
+    }
+}
+
+/* EFEITO HOVER - CARTÕES DOS NOIVOS */
+
+.noivos-diferencial-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.noivos-diferencial-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.24);
+}
+
+.noivos-diferencial-icone {
+    transition: box-shadow 0.35s ease;
+}
+
+.noivos-diferencial-card:hover .noivos-diferencial-icone {
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .noivos-diferencial-card,
+    .noivos-diferencial-icone {
+        transition: none;
+    }
+}
+ 
+/* TEXTO ABAIXO DO TÍTULO PRINCIPAL */
+
+.noivos-contato-container > p {
+    font-family: 'Acherus Class Light', Arial, sans-serif;
+    font-size: 19px;
+    line-height: 1.7;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .noivos-contato-container > p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+/* BANNER NOIVOS - 800PX NO CELULAR */
+
+@media screen and (max-width: 600px) {
+
+    body .noivos-hero {
+        height: 850px !important;
+        min-height: 850px !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+    }
+
+    body .noivos-hero-container {
+        height: 800px !important;
+        min-height: 800px !important;
+        max-height: none !important;
+    }
+}
+
+/* ==========================================
+   BANNER NOIVOS - TEXTOS MAIORES NO CELULAR
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* TÍTULO PRINCIPAL */
+    body .noivos-hero-card h1 {
+        font-size: 30px !important;
+        line-height: 1.3 !important;
+        font-weight: 400 !important;
+        margin-bottom: 20px !important;
+    }
+
+    /* TEXTO DESCRITIVO */
+    body .noivos-hero-card p {
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+        margin-bottom: 24px !important;
+    }
+
+    /* BOTÃO DE AGENDAMENTO */
+    body .noivos-hero-botao {
+        font-size: 14px !important;
+        line-height: 1.4 !important;
+        padding: 13px 20px !important;
+    }
+}
+
+/* TEXTO DA COLEÇÃO DE NOIVOS - MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    .noivos-colecao .noivos-colecao-intro {
+        font-family: 'Acherus Class Light', sans-serif !important;
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+        font-weight: 400 !important;
+
+        text-align: center !important;
+        margin: 12px auto 25px !important;
+        max-width: 100% !important;
+    }
+}
+
+/* ==========================================
+   DIFERENCIAIS NOIVOS - CARROSSEL MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* CONTAINER */
+    .noivos-diferenciais-container {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    /* TEXTO DE APRESENTAÇÃO */
+    .noivos-diferenciais-intro {
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+        margin: 12px auto 30px !important;
+        padding: 0 12px !important;
+        text-align: center !important;
+    }
+
+    /* ÁREA DO CARROSSEL */
+    .noivos-diferenciais-carrossel {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    /* TRILHO HORIZONTAL */
+    .noivos-diferenciais .noivos-diferenciais-grid {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 45px 8px 25px !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .noivos-diferenciais-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* CARTÕES VERDES */
+    .noivos-diferenciais .noivos-diferencial-card {
+        position: relative !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        box-sizing: border-box !important;
+
+        flex: 0 0 94% !important;
+        width: 94% !important;
+        min-width: 94% !important;
+        max-width: none !important;
+
+        height: 310px !important;
+        min-height: 310px !important;
+
+        margin: 0 !important;
+        padding: 85px 20px 25px !important;
+
+        background: #233b2d !important;
+        border-radius: 7px !important;
+
+        text-align: center !important;
+        scroll-snap-align: start;
+        transform: none !important;
+
+        box-shadow: 0 5px 12px rgba(0,0,0,.16);
+    }
+
+    /* PLAQUINHAS DOURADAS */
+    .noivos-diferenciais .noivos-diferencial-icone {
+        position: absolute !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        top: -30px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+
+        width: 200px !important;
+        height: 100px !important;
+        padding: 0 !important;
+
+        background: #dfbf80 !important;
+        color: #233b2d !important;
+
+        border-radius: 8px !important;
+        box-shadow: 0 5px 12px rgba(0,0,0,.15);
+        overflow: hidden;
+    }
+
+    /* IMAGENS DAS PLAQUINHAS */
+    .noivos-diferencial-icone img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+
+    /* ÍCONES FONT AWESOME */
+    .noivos-diferencial-icone i {
+        font-size: 48px !important;
+        color: #233b2d !important;
+    }
+
+    /* TÍTULOS */
+    .noivos-diferenciais .noivos-diferencial-card h3 {
+        font-family: 'LANCEA', Georgia, serif !important;
+        font-size: 25px !important;
+        font-weight: 400 !important;
+        line-height: 1.3 !important;
+
+        color: #f5e5b6 !important;
+        text-align: center !important;
+
+        margin: 25px 0 16px !important;
+    }
+
+    /* DESCRIÇÕES */
+    .noivos-diferenciais .noivos-diferencial-card p {
+        font-family: 'Acherus Class Light', Arial, sans-serif !important;
+        font-size: 15px !important;
+        font-weight: 400 !important;
+        line-height: 1.7 !important;
+
+        color: #fff6dc !important;
+        text-align: center !important;
+
+        max-width: 270px;
+        margin: 0 auto !important;
+    }
+
+    /* SETINHAS */
+    .noivos-diferenciais .noivos-diferenciais-seta {
+        display: flex !important;
+        position: absolute !important;
+
+        top: 55% !important;
+        bottom: auto !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 50 !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: 32px !important;
+        height: 32px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 1px solid #e5ca8e !important;
+        border-radius: 50% !important;
+
+        background: #233b2d !important;
+        color: #e5ca8e !important;
+
+        font-size: 17px !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,.2);
+        cursor: pointer;
+    }
+
+    /* SETA ESQUERDA */
+    .noivos-diferenciais-anterior {
+        left: -5px !important;
+        right: auto !important;
+    }
+
+    /* SETA DIREITA */
+    .noivos-diferenciais-proximo {
+        right: -5px !important;
+        left: auto !important;
+    }
+}
+
+/* ESCONDER SETAS NO COMPUTADOR */
+@media (min-width: 769px) {
+    .noivos-diferenciais-seta {
+        display: none !important;
+    }
+}
+
+/* ==========================================
+   AJUSTE DO BANNER NOIVOS - DESKTOP
+========================================== */
+
+@media (min-width: 901px) {
+
+    /* DIMINUI A ALTURA DA IMAGEM */
+    .noivos-hero,
+    .noivos-hero-container {
+        height: 900px;
+        min-height: 420px;
+    }
+
+    /* MANTÉM O NOIVO BEM POSICIONADO */
+    .noivos-hero {
+        background-size: cover;
+        background-position: 62% 25%;
+    }
+
+    /* DIMINUI UM POUCO O TÍTULO */
+    .noivos-hero-card h1 {
+        font-size: 37px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    /* AJUSTA A DESCRIÇÃO */
+    .noivos-hero-card p {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+}
+
+/* ==========================================
+   ÍCONES PNG - INFORMAÇÕES NOIVOS
+========================================== */
+
+.noivos-informacoes .noivos-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.noivos-informacoes .noivos-info-icone {
+    display: block;
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.noivos-informacoes .noivos-info-item span {
+    flex: 1;
+    min-width: 0;
+}
+
+/* RODAPÉ - DIREITOS AUTORAIS */
+
+.site-footer {
+    background: var(--verde);
+    color: var(--dourado-claro);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 16px;
+}

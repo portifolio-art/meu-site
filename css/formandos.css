@@ -1,0 +1,1398 @@
+
+/* ==========================================
+   FORMANDOS - BANNER PRINCIPAL
+========================================== */
+
+.formandos-hero {
+    width: 100%;
+    min-height: 900px;
+
+    display: flex;
+    align-items: center;
+
+    /* IMAGEM DO BANNER */
+    background-image: url("/assents/images/banner-home-formandos.webp");
+background-color: #898684;
+    background-size: cover;
+    background-position: -5% 40%;
+    background-repeat: no-repeat;
+}
+
+/* CONTAINER */
+
+.formandos-hero-container {
+    width: 100%;
+    max-width: 1420px;
+    min-height: 560px;
+
+    margin: 0 auto;
+    padding: 35px 7%;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+}
+
+/* CARTÃO VERDE */
+
+.formandos-hero-card {
+    width: 43%;
+    max-width: 500px;
+
+    padding: 28px 26px;
+    box-sizing: border-box;
+
+    background: rgba(35, 59, 45, 0.82);
+    border-radius: 9px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.16);
+
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.formandos-hero-card h1 {
+    margin: 0 0 18px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    color: #f3d8a3;
+}
+
+/* DESCRIÇÃO */
+
+.formandos-hero-card p {
+    margin: 0 0 22px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+
+    color: #ffffff;
+}
+
+/* BOTÃO */
+
+.formandos-hero-botao {
+    display: inline-block;
+
+    padding: 13px 24px;
+    border-radius: 30px;
+
+    background: #e8c776;
+    color: #233b2d;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background 0.3s ease;
+}
+
+.formandos-hero-botao:hover {
+    background: #f3d996;
+    color: #233b2d;
+}
+
+/* ==========================================
+   RESPONSIVIDADE DO BANNER
+========================================== */
+
+@media (max-width: 900px) {
+
+    .formandos-hero-card {
+        width: 55%;
+    }
+
+    .formandos-hero-card h1 {
+        font-size: 30px;
+    }
+
+    .formandos-hero-card p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .formandos-hero {
+        min-height: 650px;
+        background-position: 62% 20%;
+    }
+
+    .formandos-hero-container {
+        min-height: 650px;
+        padding: 25px 18px;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .formandos-hero-card {
+        width: 100%;
+        max-width: 430px;
+        padding: 24px 20px;
+    }
+
+    .formandos-hero-card h1 {
+        font-size: 28px;
+    }
+
+    .formandos-hero-card p {
+        font-size: 14px;
+    }
+
+    .formandos-hero-botao {
+        font-size: 13px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* ==========================================
+   COLEÇÃO DE TERNOS
+========================================== */
+
+.formandos-colecao {
+    padding: 20px 15px 30px;
+    background: #faf8f5;
+}
+
+.formandos-colecao-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 30px 35px;
+    background: #faf9f6;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.13);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* TÍTULO */
+
+.formandos-colecao h2 {
+    margin: 0 0 8px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 31px;
+    font-weight: 400;
+    color: #233b2d;
+}
+
+/* DESCRIÇÃO */
+
+.formandos-colecao-intro {
+    margin: 0 auto 20px;
+    max-width: 1100px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #344b3e;
+}
+
+/* CARROSSEL */
+
+.formandos-carrossel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.formandos-carrossel-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.formandos-carrossel-trilho {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.formandos-carrossel-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARDS DOS TERNOS */
+
+
+/* ==========================================
+   CARDS DOS TERNOS - FORMANDOS
+========================================== */
+
+.formandos-terno {
+    position: relative;
+
+    /* Largura das fotos igual à proposta original */
+    flex: 0 0 28%;
+    min-width: 0;
+
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+
+    overflow: hidden;
+    background: #eae5df;
+
+    cursor: pointer;
+    scroll-snap-align: start;
+}
+
+/* IMAGENS DOS TERNOS */
+
+.formandos-terno img {
+    display: block;
+
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transition: transform 1.2s ease-in-out;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.formandos-terno:hover img {
+    transform: scale(1.025);
+}
+
+/* ETIQUETAS DOS TERNOS */
+
+.formandos-terno-etiqueta {
+    position: absolute;
+    left: 9px;
+    bottom: 10px;
+
+    max-width: calc(100% - 18px);
+    padding: 6px 12px;
+
+    border-radius: 20px;
+    background: #ffffff;
+    color: #233b2d;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* FOTOS */
+
+.formandos-terno img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 1.2s ease-in-out;
+}
+
+.formandos-terno:hover img {
+    transform: scale(1.025);
+}
+
+/* ETIQUETAS */
+
+.formandos-terno-etiqueta {
+    position: absolute;
+    left: 9px;
+    bottom: 10px;
+    max-width: calc(100% - 18px);
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #ffffff;
+    color: #233b2d;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* SETAS */
+
+.formandos-carrossel-seta {
+    flex: 0 0 28px;
+    border: 0;
+    background: transparent;
+    color: #849188;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   RESPONSIVIDADE DA VITRINE
+========================================== */
+
+@media (max-width: 1100px) {
+    .formandos-terno {
+        flex-basis: calc((100% - 30px) / 3);
+    }
+}
+
+@media (max-width: 750px) {
+    .formandos-terno {
+        flex-basis: calc((100% - 15px) / 2);
+    }
+
+    .formandos-hero-card {
+        width: 50%;
+    }
+}
+
+@media (max-width: 480px) {
+    .formandos-hero,
+    .formandos-hero-container {
+        min-height: 650px;
+    }
+
+    .formandos-hero {
+        background-position: 65% top;
+    }
+
+    .formandos-hero-container {
+        padding: 25px 18px;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .formandos-hero-card {
+        width: 100%;
+    }
+
+    .formandos-terno {
+        flex-basis: 85%;
+    }
+
+    .formandos-terno img {
+        height: 380px;
+    }
+}
+
+
+
+/* ==========================================
+   DIFERENCIAIS E CONTATO - FORMANDOS
+========================================== */
+
+.formandos-diferenciais,
+.formandos-contato {
+    padding: 12px 15px;
+    background: #faf8f5;
+}
+
+/* CONTAINER PADRÃO */
+
+.formandos-secao-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 28px 25px;
+    box-sizing: border-box;
+
+    background: #faf9f6;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.13);
+    text-align: center;
+}
+
+/* CONTAINER DOS DIFERENCIAIS */
+
+.formandos-diferenciais .formandos-secao-container {
+    max-width: 1421px;
+    padding: 28px 18px 18px;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+
+.formandos-diferenciais h2,
+.formandos-contato h2 {
+    margin: 0 0 10px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: clamp(23px, 2.5vw, 30px);
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #233b2d;
+}
+
+/* DESCRIÇÃO DAS SEÇÕES */
+
+.formandos-secao-intro {
+    max-width: 1050px;
+    margin: 0 auto 28px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+
+    color: #344b3e;
+}
+
+/* ==========================================
+   GRID DOS QUATRO CARTÕES
+========================================== */
+
+.formandos-diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 18px;
+    padding-top: 30px;
+}
+
+/* ==========================================
+   CARTÕES VERDES
+========================================== */
+
+.formandos-diferencial-card {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 350px;
+
+    padding: 80px 18px 25px;
+    margin: 0;
+    box-sizing: border-box;
+
+    background: #233b2d;
+    border: 0;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.17);
+    text-align: center;
+}
+
+/* ==========================================
+   PLAQUINHAS DOURADAS
+========================================== */
+
+.formandos-diferencial-icone {
+    position: absolute;
+
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 165px;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px;
+    box-sizing: border-box;
+
+    background: #dfbf80;
+    color: #233b2d;
+
+    border-radius: 8px;
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+}
+
+/* ÍCONES FONT AWESOME */
+
+.formandos-diferencial-icone i {
+    font-size: 48px;
+    color: #233b2d;
+    line-height: 1;
+}
+
+/* ÍCONES EM IMAGEM */
+
+.formandos-diferencial-icone img {
+    display: block;
+
+    width: 90%;
+    height: 90%;
+
+    max-width: none;
+    max-height: none;
+
+    object-fit: contain;
+}
+
+/* ==========================================
+   TÍTULOS DOS CARTÕES
+========================================== */
+
+.formandos-diferencial-card h3 {
+    margin: 0 0 15px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    color: #f3d8a3;
+}
+
+/* ==========================================
+   DESCRIÇÕES DOS CARTÕES
+========================================== */
+
+.formandos-diferencial-card p {
+    margin: 0 auto;
+    max-width: 290px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.5;
+
+    color: #fff6dc;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
+
+@media (min-width: 769px) and (max-width: 900px) {
+
+    .formandos-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 50px 18px;
+    }
+
+    .formandos-diferencial-card {
+        min-height: 300px;
+    }
+
+    .formandos-diferencial-card h3 {
+        font-size: 24px;
+    }
+
+    .formandos-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+
+
+/* ==========================================
+   CONTATO E DÚVIDAS - FORMANDOS
+========================================== */
+
+/* SEÇÃO PRINCIPAL */
+
+.formandos-contato {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0 15px 35px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.formandos-contato .formandos-secao-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 28px 16px 35px;
+    box-sizing: border-box;
+
+    background: #faf9f6;
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.13);
+    text-align: center;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.formandos-contato h2 {
+    margin: 0 0 10px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #233b2d;
+}
+
+/* DESCRIÇÃO PRINCIPAL */
+
+.formandos-contato .formandos-secao-intro {
+    max-width: 1050px;
+    margin: 0 auto 28px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+/* ==========================================
+   GRID - DÚVIDAS E INFORMAÇÕES
+========================================== */
+
+.formandos-contato-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* TÍTULOS DAS COLUNAS */
+
+.formandos-faq h3,
+.formandos-informacoes h3 {
+    margin: 0 0 18px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 29.6px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    text-align: center;
+    color: #233b2d;
+}
+
+
+/* ==========================================
+   DÚVIDAS FREQUENTES
+========================================== */
+
+.formandos-faq details {
+    border-bottom: 1px solid #e2ded6;
+}
+
+.formandos-faq summary {
+    position: relative;
+    padding: 15px 28px 15px 0;
+
+    list-style: none;
+    cursor: pointer;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #233b2d;
+}
+
+.formandos-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.formandos-faq summary::marker {
+    content: "";
+}
+
+.formandos-faq summary::after {
+    content: "+";
+
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    font-size: 25px;
+    line-height: 1;
+    color: #233b2d;
+}
+
+.formandos-faq details[open] summary::after {
+    content: "−";
+}
+
+.formandos-faq details p {
+    margin: 0;
+    padding: 0 10px 15px 0;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+/* ==========================================
+   INFORMAÇÕES
+========================================== */
+
+.formandos-informacoes p {
+    margin: 0 0 10px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 20px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+/* ==========================================
+   ÍCONES PNG - INFORMAÇÕES
+========================================== */
+
+.formandos-informacoes .formandos-info-icone {
+    display: inline-block;
+
+    width: 22px;
+    height: 22px;
+
+    margin-right: 8px;
+
+    object-fit: contain;
+    vertical-align: -3px;
+}
+
+/* TEXTOS EM DESTAQUE */
+
+.formandos-informacoes strong {
+    color: #233b2d;
+}
+
+/* LINKS */
+
+.formandos-informacoes a:not(.formandos-contato-botao) {
+    color: #233b2d;
+    text-decoration: underline;
+}
+
+/* SUBTÍTULO DA CHAMADA */
+
+.formandos-informacoes h3:not(:first-child) {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO DA CHAMADA */
+
+.formandos-informacoes .formandos-informacoes-chamada {
+    text-align: center;
+}
+
+/* ==========================================
+   BOTÃO WHATSAPP
+========================================== */
+
+.formandos-contato-botao,
+.formandos-contato-botao:visited {
+    display: table;
+
+    margin: 18px auto 0;
+    padding: 12px 24px;
+
+    background: #233b2d;
+    border-radius: 30px;
+
+    color: #ffffff;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.13);
+
+    transition: background 0.3s ease;
+}
+
+.formandos-contato-botao:hover {
+    background: #365841;
+    color: #ffffff;
+}
+
+/* ==========================================
+   RESPONSIVIDADE DOS TEXTOS E ÍCONES
+========================================== */
+
+@media (max-width: 768px) {
+
+    .formandos-faq summary {
+        font-size: 18px;
+    }
+
+    .formandos-faq details p {
+        font-size: 18px;
+    }
+
+    .formandos-informacoes p {
+        font-size: 18px;
+    }
+
+    .formandos-informacoes .formandos-info-icone {
+        width: 20px;
+        height: 20px;
+        margin-right: 6px;
+        vertical-align: -3px;
+    }
+
+    .formandos-contato-botao {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* ==========================================
+   TEXTO INFERIOR - FORMANDOS
+========================================== */
+
+.formandos-contato-observacao {
+    display: block;
+
+    width: 100%;
+    max-width: 950px;
+
+    margin: 35px auto 20px;
+    padding: 0 20px;
+    box-sizing: border-box;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: #344b3e;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .formandos-contato-observacao {
+        max-width: 100%;
+        margin: 25px auto 20px;
+        padding: 0 15px;
+
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+}
+
+
+
+/* ==========================================
+   MAPA - FORMANDOS
+   LARGURA TOTAL DA TELA
+========================================== */
+
+.formandos-mapa {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 500px;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+    border-radius: 0;
+}
+
+.formandos-mapa iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* ==========================================
+   MAPA - CELULAR
+========================================== */
+
+@media (max-width: 768px) {
+
+    .formandos-mapa {
+        height: 380px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVIDADE DO CONTATO
+========================================== */
+
+@media (max-width: 768px) {
+
+    .formandos-contato {
+        padding: 0 10px 25px;
+    }
+
+    .formandos-contato .formandos-secao-container {
+        padding: 25px 15px;
+    }
+
+    .formandos-contato h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .formandos-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .formandos-faq h3,
+    .formandos-informacoes h3 {
+        font-size: 23px;
+    }
+
+    .formandos-faq summary,
+    .formandos-informacoes p {
+        font-size: 14px;
+    }
+
+    .formandos-mapa {
+        height: 350px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 850px) {
+    .formandos-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 12px;
+    }
+
+    .formandos-contato-grid {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .formandos-diferenciais,
+    .formandos-contato {
+        padding: 12px 10px;
+    }
+
+    .formandos-secao-container {
+        padding: 28px 15px;
+    }
+
+    .formandos-diferenciais h2,
+    .formandos-contato h2 {
+        font-size: 25px;
+    }
+
+    .formandos-diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .formandos-diferencial-card {
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+    }
+
+    .formandos-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .formandos-mapa {
+        height: 300px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .formandos-hero,
+    .formandos-hero-container {
+        height: 800px !important;
+        min-height: 800px !important;
+        max-height: none !important;
+    }
+}
+
+/* ==========================================
+   BANNER FORMANDOS - CELULAR
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    .formandos-hero {
+        height: 800px !important;
+        min-height: 800px !important;
+        max-height: none !important;
+
+        background-size: cover !important;
+
+background-position: 50% center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .formandos-hero-container {
+        height: 100% !important;
+        min-height: 800px !important;
+        max-height: none !important;
+    }
+
+    .formandos-hero-card h1 {
+        font-size: 30px !important;
+        line-height: 1.3 !important;
+    }
+
+    .formandos-hero-card p {
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+    }
+
+    .formandos-hero-botao {
+        font-size: 13px !important;
+        padding: 12px 18px !important;
+    }
+}
+
+/* ==========================================
+   COLEÇÃO FORMANDOS - AJUSTES MOBILE
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* Espaçamento da seção */
+    .formandos-colecao {
+        padding: 18px 6px !important;
+    }
+
+    .formandos-colecao-container {
+        padding: 22px 8px 28px !important;
+    }
+
+    /* Título maior */
+    .formandos-colecao h2 {
+        font-size: 24px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 12px !important;
+    }
+
+    /* Descrição maior */
+    .formandos-colecao-intro {
+        font-size: 14px !important;
+        line-height: 1.6 !important;
+        margin-bottom: 22px !important;
+    }
+
+    /* Área do carrossel */
+    .formandos-carrossel {
+        width: 100% !important;
+        gap: 2px !important;
+    }
+
+    .formandos-carrossel-janela {
+        flex: 1 !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
+    }
+
+    /* Fotos maiores */
+    .formandos-vestido {
+        flex: 0 0 94% !important;
+        width: 94% !important;
+        min-width: 94% !important;
+        max-width: none !important;
+    }
+
+    .formandos-vestido img {
+        width: 100% !important;
+        height: auto !important;
+        aspect-ratio: 3 / 4 !important;
+        object-fit: cover !important;
+        object-position: center top !important;
+    }
+
+    /* Setinhas preservadas */
+    .formandos-seta {
+        flex: 0 0 20px !important;
+        width: 20px !important;
+        font-size: 21px !important;
+    }
+}
+
+/* ==========================================
+   FORMANDOS - DIFERENCIAIS MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .formandos-diferenciais-container {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    .formandos-diferenciais h2 {
+        font-size: 26px !important;
+        line-height: 1.3 !important;
+    }
+
+    .formandos-diferenciais-intro {
+        font-size: 15px !important;
+        line-height: 1.65 !important;
+        margin-bottom: 30px !important;
+    }
+
+    /* Área do carrossel */
+    .formandos-diferenciais-carrossel {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* Trilho */
+    .formandos-diferenciais-grid {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 45px 8px 25px !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .formandos-diferenciais-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Cartões verdes */
+    .formandos-diferencial-card {
+        position: relative !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        box-sizing: border-box !important;
+
+        flex: 0 0 94% !important;
+        width: 94% !important;
+        min-width: 94% !important;
+        max-width: none !important;
+
+        height: 350px !important;
+        min-height: 350px !important;
+
+        margin: 0 !important;
+        padding: 85px 20px 25px !important;
+
+        background: #233b2d !important;
+        border-radius: 7px !important;
+        text-align: center !important;
+
+        scroll-snap-align: start;
+        transform: none !important;
+
+        box-shadow: 0 5px 12px rgba(0,0,0,.16);
+    }
+
+    
+
+    /* ==========================================
+       TÍTULOS DOS CARTÕES - MOBILE
+    ========================================== */
+
+    .formandos-diferencial-card h3 {
+        font-family: 'LANCEA', Georgia, serif !important;
+        font-size: 25px !important;
+        font-weight: 400 !important;
+        line-height: 1.3 !important;
+        color: #f5e5b6 !important;
+        text-align: center !important;
+        margin: 25px 0 16px !important;
+    }
+
+    /* ==========================================
+       DESCRIÇÕES DOS CARTÕES - MOBILE
+    ========================================== */
+
+    .formandos-diferencial-card p {
+        font-family: 'Acherus Class Light', Arial, sans-serif !important;
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+        color: #fff6dc !important;
+        text-align: center !important;
+        max-width: 270px;
+        margin: 0 auto !important;
+    }
+
+    /* ==========================================
+       SETAS DO CARROSSEL - MOBILE
+    ========================================== */
+
+    .formandos-diferenciais-seta {
+        position: absolute !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        top: 55% !important;
+        bottom: auto !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 50 !important;
+
+        width: 32px !important;
+        height: 32px !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 1px solid #e5ca8e !important;
+        border-radius: 50% !important;
+
+        background: #233b2d !important;
+        color: #e5ca8e !important;
+
+        font-size: 17px !important;
+
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+        cursor: pointer;
+    }
+
+    /* SETA ANTERIOR */
+
+    .formandos-diferenciais-anterior {
+        left: -5px !important;
+        right: auto !important;
+    }
+
+    /* PRÓXIMA SETA */
+
+    .formandos-diferenciais-proximo {
+        right: -5px !important;
+        left: auto !important;
+    }
+
+} /* FECHA @media (max-width: 768px) */
+
+
+/* ==========================================
+   ESCONDER SETAS NO COMPUTADOR
+========================================== */
+
+@media (min-width: 769px) {
+
+    .formandos-diferenciais-seta {
+        display: none !important;
+    }
+
+}
+
+/* ==========================================
+   FORMANDOS - AJUSTE DAS LETRAS DA VITRINE
+========================================== */
+
+/* TÍTULO */
+.formandos-colecao h2 {
+    font-size: 33px;
+}
+
+/* DESCRIÇÃO */
+.formandos-colecao-intro {
+    font-size: 15px;
+}
+
+/* ETIQUETAS DOS TERNOS */
+.formandos-terno-etiqueta {
+    font-size: 13px;
+}
+
+/* ==========================================
+   FORMANDOS - CABEÇALHO PADRONIZADO
+========================================== */
+
+/* LINK INÍCIO */
+
+.site-header .main-nav > a,
+.site-header .main-nav > a:visited {
+    color: #f5e5b6;
+    text-decoration: none;
+}
+
+/* REDES SOCIAIS */
+
+
+.site-header .header-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    left: -25px;
+}
+
+
+/* CÍRCULOS DOS ÍCONES */
+
+.site-header .header-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+
+    padding: 0;
+    border-radius: 50%;
+
+    background: #e5ca8e;
+    color: #233b2d;
+
+    text-decoration: none;
+}
+
+/* ÍCONES DENTRO DOS CÍRCULOS */
+
+.site-header .header-social a i {
+    font-size: 12px;
+    line-height: 1;
+    color: #233b2d;
+}
+
+/* HOVER */
+
+.site-header .header-social a:hover {
+    background: #f5e5b6;
+}
+
+.site-header .header-social a:hover i {
+    color: #233b2d;
+}
+/* RODAPÉ - DIREITOS AUTORAIS */
+
+.site-footer {
+    background: var(--verde);
+    color: var(--dourado-claro);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 16px;
+}

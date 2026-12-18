@@ -1,0 +1,1688 @@
+
+
+
+/* ==========================================
+   BANNER PRINCIPAL - MADRINHAS
+   MEDIDAS DO WORDPRESS ORIGINAL
+========================================== */
+
+.madrinhas-hero {
+    position: relative;
+    width: 100%;
+    height: 800px;
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("../assents/images/banner-vestidos-madrinhas-scaled.webp");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-color: #e9e5e2;
+}
+
+/* ==========================================
+   CONTAINER DO BANNER
+========================================== */
+
+.madrinhas-hero-container {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+
+    margin: 0;
+    padding: 30px 25px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* ==========================================
+   CAIXA VERDE - PADRÃO WORDPRESS ORIGINAL
+========================================== */
+
+.madrinhas-hero .madrinhas-hero-card {
+    display: block;
+    flex: 0 0 567.36px;
+
+    width: 567.36px;
+    min-width: 0;
+    max-width: 100%;
+
+    margin: 0;
+    padding: 24px;
+    box-sizing: border-box;
+
+    background: rgba(35, 59, 45, 0.72);
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.16);
+
+    text-align: center;
+}
+
+/* ==========================================
+   TÍTULO
+========================================== */
+
+.madrinhas-hero .madrinhas-hero-card h1 {
+    margin: 0 0 16px;
+
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+
+    color: #f3d8a3;
+    text-align: center;
+}
+
+/* ==========================================
+   DESCRIÇÃO
+========================================== */
+
+.madrinhas-hero .madrinhas-hero-card p {
+    margin: 0 0 28px;
+
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 14.4px;
+    font-weight: 300;
+    line-height: 1.55;
+
+    color: #ffffff;
+    text-align: center;
+}
+
+/* ==========================================
+   BOTÃO DOURADO
+========================================== */
+
+.madrinhas-hero .madrinhas-hero-botao {
+    display: inline-block;
+    padding: 13px 25px;
+
+    background: #e8c776;
+    border-radius: 50px;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    color: #233b2d;
+    text-decoration: none;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    transition: background-color 0.3s ease;
+}
+
+.madrinhas-hero .madrinhas-hero-botao:hover {
+    background: #f3d58b;
+    color: #233b2d;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+========================================== */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .madrinhas-hero {
+        height: 600px;
+        min-height: 600px;
+    }
+
+    .madrinhas-hero-container {
+        padding: 30px 25px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card {
+        flex: 0 1 567.36px;
+
+        width: 567.36px;
+        min-width: 0;
+        max-width: 100%;
+
+        padding: 24px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card h1 {
+        font-size: 34px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card p {
+        font-size: 14px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+========================================== */
+
+@media (max-width: 600px) {
+
+    .madrinhas-hero {
+        height: 800px;
+        min-height: 650px;
+
+        background-size: cover;
+        background-position: 64% center;
+    }
+
+    .madrinhas-hero-container {
+        width: 100%;
+        height: 100%;
+
+        padding: 25px 18px;
+
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card {
+        flex: 0 1 430px;
+
+        width: 100%;
+        min-width: 0;
+        max-width: 430px;
+
+        padding: 25px 20px;
+        margin: 0;
+
+        border-radius: 10px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card h1 {
+        font-size: 27px;
+        line-height: 1.25;
+        margin-bottom: 16px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-card p {
+        font-size: 13px;
+        line-height: 1.55;
+        margin-bottom: 25px;
+    }
+
+    .madrinhas-hero .madrinhas-hero-botao {
+        padding: 12px 20px;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+}
+
+
+/* ==========================================
+   COLEÇÃO MADRINHAS
+========================================== */
+
+.madrinhas-colecao {
+    padding: 35px 20px 45px;
+    background: #faf8f5;
+}
+
+.madrinhas-colecao-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 30px 25px 35px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+.madrinhas-colecao h2 {
+    margin: 0 0 12px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 39px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #233b2d;
+}
+
+.madrinhas-colecao-descricao {
+    max-width: 1200px;
+    margin: 0 auto 28px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* CARROSSEL */
+
+.madrinhas-carrossel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.madrinhas-carrossel-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.madrinhas-carrossel-trilho {
+    display: flex;
+    gap: 15px;
+    padding: 12px 3px 22px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.madrinhas-carrossel-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+/* ==========================================
+   CARTÕES E HOVER - PADRÃO ORIGINAL CLASS
+========================================== */
+
+.madrinhas-vestido {
+    position: relative;
+    flex: 0 0 28%;
+    min-width: 250px;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: #eee;
+    overflow: hidden;
+    cursor: pointer;
+    scroll-snap-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.madrinhas-vestido img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: top;
+
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    will-change: transform;
+
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+
+    transition: transform 0.3s ease;
+}
+
+/* EFEITO ORIGINAL AO PASSAR O MOUSE */
+
+@media (hover: hover) and (pointer: fine) {
+    .madrinhas-vestido:hover img {
+        transform: scale(1.05) translateZ(0);
+    }
+}
+
+/* ETIQUETAS ORIGINAIS */
+
+.madrinhas-vestido-etiqueta {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    max-width: calc(100% - 30px);
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.9);
+    color: #111;
+
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 0.85rem;
+    font-weight: bold;
+
+    pointer-events: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* SETAS */
+
+.madrinhas-seta {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 45px;
+    border: 0;
+    background: transparent;
+    color: #233b2d;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.madrinhas-seta:hover {
+    color: #b38a58;
+}
+
+/* BOTÃO AGENDAR */
+
+.madrinhas-agendar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 30px;
+    background: #233b2d;
+    color: #fff;
+    border-radius: 30px;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.madrinhas-agendar:hover {
+    background: #365841;
+    color: #fff;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .madrinhas-colecao h2 {
+        font-size: 32px;
+    }
+
+    .madrinhas-colecao-descricao {
+        font-size: 16px;
+    }
+
+    .madrinhas-vestido {
+        flex-basis: 45%;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .madrinhas-colecao {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao-container {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao h2 {
+        font-size: 27px;
+    }
+
+    .madrinhas-colecao-descricao {
+        font-size: 15px;
+    }
+
+    .madrinhas-carrossel {
+        gap: 3px;
+    }
+
+    .madrinhas-seta {
+        flex: 0 0 23px;
+        width: 23px;
+        font-size: 22px;
+    }
+
+    .madrinhas-vestido {
+        flex-basis: 80%;
+    }
+
+    .madrinhas-vestido-etiqueta {
+        font-size: 11px;
+    }
+
+    .madrinhas-agendar {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .madrinhas-carrossel-trilho {
+        scroll-behavior: auto;
+    }
+
+    .madrinhas-vestido img,
+    .madrinhas-vestido {
+        transition: none;
+    }
+}
+
+/* ==========================================
+   GALERIA EM TELA INTEIRA
+========================================== */
+
+.madrinhas-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,.94);
+}
+
+.madrinhas-modal.ativo {
+    display: flex;
+}
+
+.madrinhas-modal-midia {
+    width: calc(100% - 110px);
+    height: calc(100vh - 95px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.madrinhas-modal-midia img,
+.madrinhas-modal-midia video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.madrinhas-modal-fechar {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    z-index: 2;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.madrinhas-modal-seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 40px;
+    height: 50px;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.madrinhas-modal-anterior {
+    left: 10px;
+}
+
+.madrinhas-modal-proximo {
+    right: 10px;
+}
+
+
+/* ==========================================
+   GALERIA - FOTO COM BOTÃO ABAIXO
+========================================== */
+
+.madrinhas-modal {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+/* ÁREA DA FOTOGRAFIA */
+
+.madrinhas-modal-midia {
+    width: calc(100% - 110px);
+    height: auto;
+    max-height: calc(100dvh - 110px);
+    min-height: 0;
+    flex: 0 1 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.madrinhas-modal-midia img,
+.madrinhas-modal-midia video {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: calc(100dvh - 110px);
+    object-fit: contain;
+}
+
+/* BOTÃO DOURADO ABAIXO DA FOTO */
+
+.madrinhas-modal-whatsapp {
+    position: static;
+    left: auto;
+    bottom: auto;
+    transform: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: max-content;
+    max-width: calc(100% - 40px);
+    margin: 0;
+    padding: 12px 30px;
+
+    background: #e8c776;
+    color: #1e3328;
+
+    border: none;
+    border-radius: 50px;
+
+    font-family: 'Acherus Class', Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.4;
+
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+
+    box-shadow: 0 8px 16px rgba(0,0,0,.15);
+    transition: background-color .3s ease;
+}
+
+.madrinhas-modal-whatsapp:hover {
+    background: #f3d58b;
+    color: #1e3328;
+    transform: none;
+}
+
+@media (max-width: 600px) {
+    .madrinhas-modal-midia {
+        width: calc(100% - 55px);
+        max-height: calc(100dvh - 100px);
+    }
+
+    .madrinhas-modal-midia img,
+    .madrinhas-modal-midia video {
+        max-height: calc(100dvh - 100px);
+    }
+
+    .madrinhas-modal-whatsapp {
+        padding: 11px 24px;
+        font-size: 14px;
+    }
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .madrinhas-vestido {
+        flex-basis: calc((100% - 30px) / 3);
+    }
+}
+
+@media (max-width: 600px) {
+    .madrinhas-colecao {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao-container {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-colecao h2 {
+        font-size: 26px;
+    }
+
+    .madrinhas-colecao-descricao {
+        font-size: 13px;
+    }
+
+    .madrinhas-carrossel {
+        gap: 3px;
+    }
+
+    .madrinhas-seta {
+        flex-basis: 23px;
+        width: 23px;
+    }
+
+    .madrinhas-vestido {
+        flex-basis: 80%;
+    }
+
+    .madrinhas-modal-midia {
+        width: calc(100% - 55px);
+        height: calc(100vh - 100px);
+    }
+
+    .madrinhas-modal-seta {
+        width: 25px;
+        font-size: 20px;
+    }
+
+    .madrinhas-modal-whatsapp {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .madrinhas-carrossel-trilho {
+        scroll-behavior: auto;
+    }
+
+    .madrinhas-vestido img {
+        transition: none;
+    }
+}
+
+
+/* ==========================================
+   DIFERENCIAIS - MADRINHAS
+   PROPORÇÕES DO SITE ORIGINAL
+========================================== */
+
+.madrinhas-diferenciais {
+    width: 100%;
+    padding: 20px 25px 35px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+.madrinhas-diferenciais-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 30px 12px 20px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.madrinhas-diferenciais h2 {
+    max-width: 1300px;
+    margin: 0 auto 20px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+/* TEXTO INTRODUTÓRIO */
+
+.madrinhas-diferenciais-intro {
+    max-width: 1300px;
+    margin: 0 auto 40px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* QUATRO CARTÕES */
+
+.madrinhas-diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 30px;
+}
+
+/* CARTÕES VERDES */
+
+.madrinhas-diferencial-card {
+    position: relative;
+    min-width: 0;
+    min-height: 400px;
+    margin: 0;
+    padding: 60px 20px 28px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: #233b2d;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.13);
+    text-align: center;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+/* EFEITO DOS CARTÕES */
+
+.madrinhas-diferencial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,.18);
+}
+
+/* ÍCONES DOURADOS */
+
+.madrinhas-diferencial-card img {
+    display: block;
+    width: 140px;
+    max-width: 85%;
+    height: 70px;
+    flex-shrink: 0;
+    margin: -90px auto 20px;
+
+    object-fit: contain;
+    border-radius: 10px;
+    background: #d9ba80;
+    box-shadow: 0 4px 10px rgba(0,0,0,.14);
+}
+
+/* TÍTULOS DOS CARTÕES */
+
+.madrinhas-diferencial-card h3 {
+    margin: 0 0 20px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #f5e5b6;
+}
+
+/* DESCRIÇÕES */
+
+.madrinhas-diferencial-card p {
+    margin: 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.55;
+    color: #fff6dc;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .madrinhas-diferenciais h2 {
+        font-size: 31px;
+    }
+
+    .madrinhas-diferenciais-intro {
+        font-size: 16px;
+    }
+
+    .madrinhas-diferenciais-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 55px 20px;
+    }
+
+    .madrinhas-diferencial-card h3 {
+        font-size: 24px;
+    }
+
+    .madrinhas-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .madrinhas-diferenciais {
+        padding: 20px 12px 35px;
+    }
+
+    .madrinhas-diferenciais-container {
+        padding: 25px 15px;
+    }
+
+    .madrinhas-diferenciais h2 {
+        font-size: 27px;
+    }
+
+    .madrinhas-diferenciais-intro {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .madrinhas-diferenciais-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .madrinhas-diferencial-card {
+        width: 100%;
+        max-width: 380px;
+        min-height: 315px;
+        margin: 0 auto;
+    }
+
+    .madrinhas-diferencial-card h3 {
+        font-size: 24px;
+    }
+
+    .madrinhas-diferencial-card p {
+        font-size: 15px;
+    }
+}
+
+
+/* ==========================================
+   GALERIA DA LOJA - MADRINHAS
+========================================== */
+
+.madrinhas-experiencia {
+    width: 100%;
+    padding: 25px 25px 35px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+.madrinhas-experiencia-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 35px 45px 30px;
+    box-sizing: border-box;
+    background: #faf9f6;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.madrinhas-experiencia h2 {
+    margin: 0 auto 20px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+/* SUBTÍTULO */
+
+.madrinhas-experiencia-subtitulo {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #344b3e;
+}
+
+/* CARROSSEL */
+
+.madrinhas-loja-carrossel {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.madrinhas-loja-janela {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* TRILHO DAS FOTOGRAFIAS */
+
+.madrinhas-loja-trilho {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    padding: 10px 3px 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.madrinhas-loja-trilho::-webkit-scrollbar {
+    display: none;
+}
+
+/* FOTOGRAFIAS */
+
+.madrinhas-loja-foto {
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e9e5df;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    scroll-snap-align: start;
+}
+
+.madrinhas-loja-foto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* SETAS LATERAIS */
+
+.madrinhas-loja-seta {
+    flex: 0 0 35px;
+    width: 35px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #9ba69e;
+    font-size: 30px;
+    cursor: pointer;
+    transition: color .25s ease, transform .25s ease;
+}
+
+.madrinhas-loja-seta:hover {
+    color: #233b2d;
+    transform: scale(1.12);
+}
+
+/* TEXTO ABAIXO DAS FOTOGRAFIAS */
+
+.madrinhas-experiencia-texto {
+    max-width: 1250px;
+    margin: 40px auto 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+    color: #344b3e;
+    text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .madrinhas-experiencia-container {
+        padding: 30px 20px;
+    }
+
+    .madrinhas-experiencia h2 {
+        font-size: 31px;
+    }
+
+    .madrinhas-experiencia-subtitulo,
+    .madrinhas-experiencia-texto {
+        font-size: 16px;
+    }
+
+    .madrinhas-loja-foto {
+        flex-basis: calc((100% - 20px) / 2);
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .madrinhas-experiencia {
+        padding: 20px 12px 30px;
+    }
+
+    .madrinhas-experiencia-container {
+        padding: 25px 12px;
+    }
+
+    .madrinhas-experiencia h2 {
+        font-size: 27px;
+    }
+
+    .madrinhas-experiencia-subtitulo {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .madrinhas-loja-carrossel {
+        gap: 5px;
+    }
+
+    .madrinhas-loja-trilho {
+        gap: 12px;
+    }
+
+    .madrinhas-loja-seta {
+        flex-basis: 25px;
+        width: 25px;
+        font-size: 22px;
+    }
+
+    .madrinhas-loja-foto {
+        flex-basis: 85%;
+    }
+
+    .madrinhas-experiencia-texto {
+        margin-top: 25px;
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .madrinhas-loja-trilho {
+        scroll-behavior: auto;
+    }
+}
+
+/* COR DOS TEXTOS - PADRÃO ORIGINAL CLASS */
+
+.madrinhas-experiencia h2 {
+    color: #233b2d;
+}
+
+.madrinhas-experiencia-subtitulo,
+.madrinhas-experiencia-texto {
+    color: #344b3e;
+}
+
+
+
+/* ==========================================
+   CONTATO E DÚVIDAS - MADRINHAS
+========================================== */
+
+.madrinhas-contato {
+    width: 100%;
+    padding: 15px 25px 45px;
+    box-sizing: border-box;
+    background: #faf8f5;
+}
+
+.madrinhas-contato-container {
+    width: 100%;
+    max-width: 1421px;
+    margin: 0 auto;
+    padding: 35px 25px 45px;
+    box-sizing: border-box;
+    background-color: #faf9f6;
+    background-image: url("../assents/images/FUNDO-scaled.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.12);
+    text-align: center;
+}
+
+/* TÍTULO E INTRODUÇÃO */
+
+.madrinhas-contato h2 {
+    margin: 0 auto 20px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+}
+
+.madrinhas-contato-intro {
+    max-width: 1250px;
+    margin: 0 auto 45px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #344b3e;
+}
+
+/* DUAS COLUNAS */
+
+.madrinhas-contato-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    width: 100%;
+    align-items: start;
+    text-align: left;
+}
+
+.madrinhas-faq,
+.madrinhas-informacoes {
+    min-width: 0;
+}
+
+.madrinhas-faq h3,
+.madrinhas-informacoes h3 {
+    margin: 0 0 22px;
+    font-family: 'LANCEA', Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #233b2d;
+    text-align: center;
+}
+
+/* PERGUNTAS */
+
+.madrinhas-faq details {
+    border-bottom: 1px solid #e2ded6;
+}
+
+.madrinhas-faq summary {
+    position: relative;
+    padding: 20px 30px 20px 0;
+    list-style: none;
+    cursor: pointer;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #233b2d;
+}
+
+.madrinhas-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.madrinhas-faq summary::after {
+    content: '+';
+    position: absolute;
+    top: 50%;
+    right: 5px;
+    transform: translateY(-50%);
+    font-size: 22px;
+}
+
+.madrinhas-faq details[open] summary::after {
+    content: '−';
+}
+
+.madrinhas-faq details p {
+    margin: 0;
+    padding: 0 15px 20px 0;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #344b3e;
+}
+
+/* INFORMAÇÕES */
+
+.madrinhas-informacoes {
+    text-align: left;
+}
+
+.madrinhas-informacoes p {
+    margin: 0 0 8px;
+    font-family: 'Acherus Class Light', sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    color: #344b3e;
+}
+
+.madrinhas-informacoes strong {
+    font-weight: 700;
+    color: #233b2d;
+}
+
+.madrinhas-informacoes a:not(.madrinhas-contato-botao) {
+    color: #233b2d;
+    text-decoration: underline;
+}
+
+.madrinhas-informacoes h3:not(:first-child) {
+    margin: 30px 0 16px;
+}
+
+.madrinhas-informacoes h3:not(:first-child) + p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* BOTÃO WHATSAPP */
+
+.madrinhas-contato-botao {
+    display: table;
+    margin: 25px auto 0;
+    padding: 15px 28px;
+    border-radius: 30px;
+    background: #233b2d;
+    color: #f5e5b6;
+    font-family: 'Acherus Class', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    transition: background .3s ease;
+}
+
+.madrinhas-contato-botao:hover {
+    background: #365841;
+    color: #f5e5b6;
+}
+
+/* MAPA GRANDE, CENTRALIZADO E ABAIXO */
+
+.madrinhas-mapa {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 600px;
+    margin: 65px auto 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.madrinhas-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .madrinhas-contato-container {
+        padding: 30px 20px;
+    }
+
+    .madrinhas-contato h2 {
+        font-size: 32px;
+    }
+
+    .madrinhas-contato-intro {
+        font-size: 16px;
+    }
+
+    .madrinhas-contato-grid {
+        gap: 25px;
+    }
+
+    .madrinhas-faq h3,
+    .madrinhas-informacoes h3 {
+        font-size: 25px;
+    }
+
+    .madrinhas-faq summary,
+    .madrinhas-informacoes p {
+        font-size: 15px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .madrinhas-contato {
+        padding: 15px 12px 30px;
+    }
+
+    .madrinhas-contato-container {
+        padding: 25px 15px;
+    }
+
+    .madrinhas-contato h2 {
+        font-size: 27px;
+    }
+
+    .madrinhas-contato-intro {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .madrinhas-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .madrinhas-faq h3,
+    .madrinhas-informacoes h3 {
+        font-size: 24px;
+    }
+
+    .madrinhas-faq summary {
+        font-size: 15px;
+    }
+
+    .madrinhas-faq details p,
+    .madrinhas-informacoes p {
+        font-size: 14px;
+    }
+
+    .madrinhas-informacoes h3:not(:first-child) + p {
+        font-size: 15px;
+    }
+
+    .madrinhas-contato-botao {
+        font-size: 14px;
+        padding: 13px 24px;
+    }
+
+    .madrinhas-mapa {
+        width: 100%;
+        height: 380px;
+        margin-top: 40px;
+    }
+}
+
+
+.madrinhas-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .madrinhas-contato-grid {
+        gap: 25px;
+    }
+
+    .madrinhas-contato-container {
+        padding: 28px 20px;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .madrinhas-contato {
+        padding: 10px 12px 25px;
+    }
+
+    .madrinhas-contato-container {
+        padding: 25px 15px;
+    }
+
+    .madrinhas-contato h2 {
+        font-size: 25px;
+    }
+
+    .madrinhas-contato-intro {
+        font-size: 12px;
+        margin-bottom: 25px;
+    }
+
+    .madrinhas-contato-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .madrinhas-mapa {
+        height: 300px;
+        margin-top: 30px;
+    }
+}
+
+
+
+/* ==========================================
+   MAPA - LARGURA TOTAL
+========================================== */
+
+.class-mapa {
+    position: relative;
+    display: block;
+    clear: both;
+
+    width: 100%;
+    height: 500px;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+}
+
+.class-mapa iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .class-mapa {
+        height: 380px;
+    }
+}
+
+
+
+/* ==========================================
+   DIFERENCIAIS MADRINHAS - CARROSSEL MOBILE
+   CARTÕES GRANDES + ÍCONES + SETINHAS
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* CONTAINER */
+    .madrinhas-diferenciais-container {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    /* ÁREA DO CARROSSEL */
+    .madrinhas-diferenciais-carrossel {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    /* TRILHO HORIZONTAL */
+    .madrinhas-diferenciais .madrinhas-diferenciais-grid {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: stretch !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 45px 8px 25px !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+    }
+
+    .madrinhas-diferenciais-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* CARTÕES VERDES */
+    .madrinhas-diferenciais .madrinhas-diferencial-card {
+        position: relative !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+
+        box-sizing: border-box !important;
+
+        flex: 0 0 94% !important;
+        width: 94% !important;
+        min-width: 94% !important;
+        max-width: none !important;
+
+        height: 310px !important;
+        min-height: 310px !important;
+
+        margin: 0 !important;
+        padding: 85px 20px 25px !important;
+
+        background: #233b2d !important;
+        border-radius: 7px !important;
+
+        text-align: center !important;
+        scroll-snap-align: start;
+
+        transform: none !important;
+        box-shadow: 0 5px 12px rgba(0,0,0,.16);
+    }
+
+    /* PLAQUINHAS DOURADAS MAIORES */
+    .madrinhas-diferenciais .madrinhas-diferencial-card > img {
+        display: block !important;
+        position: absolute !important;
+
+        top: -30px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+
+        width: 200px !important;
+        max-width: 200px !important;
+        height: 100px !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        object-fit: cover !important;
+        background: #e5ca8e;
+
+        border-radius: 8px !important;
+        box-shadow: 0 5px 12px rgba(0,0,0,.15);
+    }
+
+    /* TÍTULOS MAIORES */
+    .madrinhas-diferenciais .madrinhas-diferencial-card h3 {
+        font-family: 'LANCEA', Georgia, serif !important;
+        font-size: 25px !important;
+        font-weight: 400 !important;
+        line-height: 1.3 !important;
+
+        color: #f5e5b6 !important;
+        text-align: center !important;
+
+        margin: 25px 0 16px !important;
+    }
+
+    /* DESCRIÇÕES MAIORES */
+    .madrinhas-diferenciais .madrinhas-diferencial-card p {
+        font-family: 'Acherus Class Light', Arial, sans-serif !important;
+        font-size: 15px !important;
+        font-weight: 400 !important;
+        line-height: 1.7 !important;
+        letter-spacing: 0.1px !important;
+
+        color: #fff6dc !important;
+        text-align: center !important;
+
+        max-width: 270px;
+        margin: 0 auto !important;
+    }
+
+    /* SETINHAS NAS LATERAIS */
+    .madrinhas-diferenciais .madrinhas-diferenciais-seta {
+        display: flex !important;
+        position: absolute !important;
+
+        top: 55% !important;
+        bottom: auto !important;
+        transform: translateY(-50%) !important;
+
+        z-index: 50 !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: 32px !important;
+        height: 32px !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 1px solid #e5ca8e !important;
+        border-radius: 50% !important;
+
+        background: #233b2d !important;
+        color: #e5ca8e !important;
+
+        font-size: 17px !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,.2);
+
+        cursor: pointer;
+    }
+
+    /* SETA ESQUERDA */
+    .madrinhas-diferenciais-anterior {
+        left: -5px !important;
+        right: auto !important;
+    }
+
+    /* SETA DIREITA */
+    .madrinhas-diferenciais-proximo {
+        right: -5px !important;
+        left: auto !important;
+    }
+}
+
+/* ESCONDER SETAS NO DESKTOP */
+@media (min-width: 769px) {
+    .madrinhas-diferenciais-seta {
+        display: none !important;
+    }
+}
+
+/* ==========================================
+   ÍCONES PERSONALIZADOS - INFORMAÇÕES
+========================================== */
+
+.class-dados-contato .class-info-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    min-width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+}
+
+.class-dados-contato .class-info-icone img {
+    display: block;
+
+    width: 24px;
+    height: 24px;
+
+    object-fit: contain;
+}
+
+/* RODAPÉ - DIREITOS AUTORAIS */
+
+.site-footer {
+    background: var(--verde);
+    color: var(--dourado-claro);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 16px;
+}
